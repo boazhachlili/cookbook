@@ -82,13 +82,12 @@ Each entry in `cookbook` is a recipe object. Fields can be:
 
 ### Required
 
-- **`section`**  
-  High-level category / section, for example:
-  - `"מנות עיקריות"` (main dishes)
-  - `"כבישה טבעית"` (natural pickling)
-  - `"כבישה מהירה"` (quick pickling)
-  - `"דגים"` (fish)
-  - `"vegan"`, `"vegetarian"`, etc.
+- **`section`** — Menu category only. Allowed values: `מנות ראשונות`, `מנות עיקריות`, `פסטות`, `מרקים`, `סלטים`, `תוספות`, `כבושים`, `רטבים וממרחים`, `לחמים ומאפים`, `קינוחים`.
+
+- **`cuisine`** — Culinary origin or style, e.g. `איטלקי`, `מרוקאי`; use null when unknown. Do not infer origin from language alone.
+- **`diet`** — Dietary classification: `בשרי`, `דגי`, `צמחוני`, `טבעוני`; null if unknown.
+- **`main_ingredients`** — Array of principal ingredient names in Hebrew.
+- **`techniques`** — Array of preparation techniques in Hebrew; empty if unknown. Preserve distinctions such as natural fermentation and quick pickling here, not in section.
 
 - **`title`**  
   Unique(ish) human title of the recipe, e.g.  
@@ -101,9 +100,6 @@ Not every recipe has all fields, but GPTs should prefer adding them for new or e
 
 - **`language`**  
   e.g. `"he"`, `"en"`, `"he + en (original mix)"`.
-
-- **`diet`**  
-  e.g. `"בשרי (עוף)"`, `"בשרי (בקר)"`, `"טבעוני"`, `"צמחוני"`, `"vegetarian"`, `"vegan"`, `"דגי"`.
 
 - **`contains`**  
   For allergens/constraints. Example: `["eggs"]`.
@@ -206,7 +202,7 @@ When user asks:
   Find the recipe in `cookbook` by title (or close match) and format it nicely.
 
 - **"Show me only vegan mains"** →  
-  Filter `cookbook` by `diet` and/or `section`.
+  Filter `cookbook` by `diet` and `section` independently.
 
 - **"Build a Friday dinner menu"** →  
   Use existing recipes, group by sections (main, sides, salads, pickles, sauces).
@@ -221,7 +217,10 @@ When user asks:
      "section": "מנות עיקריות",
      "title": "Example Dish Title",
      "language": "he",
-     "diet": "בשרי (עוף)",
+     "diet": "בשרי",
+     "cuisine": null,
+     "main_ingredients": ["עוף"],
+     "techniques": [],
      "equipment": ["מחבת פסים"],
      "description": "Short description of the dish.",
      "ingredients": [
@@ -240,13 +239,13 @@ When user asks:
    }
    ```
 
-3. User copies this object and adds it as a new element to the `cookbook` array in `cookbook.json` (manually via GitHub edit).
+3. With authorized GitHub write access, fetch the latest file, check for duplicates, append the object, validate JSON and preserve existing entries, then commit directly to `main`. Otherwise provide the object for manual insertion.
 
 ### 5.4. Updating an existing recipe
 
 1. GPT identifies the recipe by `title` (and optionally `section`).
 2. GPT outputs the updated JSON object (same structure, modified fields).
-3. User replaces the original object inside `cookbook[]` with the updated one via GitHub.
+3. With authorized GitHub write access, validate and commit the targeted update directly to `main`; otherwise provide the object for manual replacement.
 
 ---
 
@@ -292,4 +291,4 @@ GPTs should:
 1. Load `cookbook.json`.
 2. Respect `user_prefs` and the conventions above.
 3. Use the `cookbook` array as the only recipe source.
-4. Generate new/updated recipe objects that match this schema for manual commit.
+4. Generate new/updated recipe objects matching this schema and commit directly to `main` when authorized.
