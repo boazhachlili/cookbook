@@ -37,56 +37,84 @@
       "source_note": "[Model Set Context #11]"
     }
   ],
-  "management_notes": "הספר הזה מנוהל לפי כללים קבועים:\n- לכל מתכון יש קטגוריה (section), שם, שפה, סוג תזונה (diet), ציוד, תיאור, מצרכים, שלבים וטיפים.\n- הקטגוריות העיקריות: מנות עוף, מנות בקר, דגים, תוספות חמות, סלטים טריים, כבושים, רטבים וממרחים, טבעוני/צמחוני, מנות אסייתיות.\n- כשמוסיפים מתכון חדש, הוא נכנס לקטגוריה אחת ברורה, עם פורמט קבוע.\n- בעת שליפה, אפשר לחפש לפי שם, קטגוריה, חומר גלם או ציוד.\n- הספר אמור להיות מקור האמת: כל שינוי במתכון נעשה כאן כדי שבעתיד ניתן יהיה לטעון את הקובץ ולשחזר את כל המידע במדויק.",
+  "management_notes": "הספר הזה מנוהל לפי כללים קבועים:\n- לכל מתכון יש קטגוריה (section), שם, שפה, סוג תזונה (diet), ציוד, תיאור, מצרכים, שלבים וטיפים.\n- הקטגוריות העיקריות: מנות עוף, מנות בקר, דגים, תוספות חמות, סלטים טריים, כבושים, רטבים וממרחים, טבעוני/צמחוני, מנות אסייתיות.\n- כשמוסיפים מתכון חדש, הוא נכנס לקטגוריה אחת ברורה, עם פורמט קבוע.\n- בעת שליפה, אפשר לחפש לפי שם, קטגוריה, חומר גלם או ציוד.\n- הספר אמור להיות מקור האמת: כל שינוי במתכון נעשה כאן כדי שבעתיד ניתן יהיה לטעון את הקובץ ולשחזר את כל המידע במדויק.\n- סיווג עצמאי: section הוא קטגוריית תפריט בלבד; cuisine הוא מקור קולינרי (null אם לא ידוע); diet הוא סוג תזונה; main_ingredients ו-techniques הן מערכי מחרוזות. אין לשלב ממדים בשדה section.",
   "cookbook": [
     {
-      "section": "uncategorized",
+      "section": "מנות עיקריות",
       "title": "פריקסה טוניסאי מושלם – כמו בשוק של רמלה",
       "language": "he",
-      "diet": "uncategorized",
+      "diet": "דגי",
       "contains": null,
       "serving_suggestion": null,
       "body": "לחמניות זהובות, קלות, לא ספוגות שמן – ומילוי נדיב וחריף בדיוק במידה\n\n⸻\n\nמצרכים ל־8 פריקסות בינוניות\n\nלבצק:\n • 500 גרם קמח לבן מנופה\n • 1 כף שמרים יבשים\n • 1 כף סוכר\n • 1 כפית מלח\n • 1 ביצה\n • 2 כפות שמן\n • 250–270 מ”ל מים חמימים (בהדרגה, עד שנוצר בצק רך וגמיש)\n\nלטיגון:\n • שמן קנולה עמוק (רצוי חדש וטרי, לא שמן ישן)\n • נייר סופג\n\nלמילוי הקלאסי:\n • טונה משומרת באיכות טובה (בשמן) – סחוטה קלות\n • ביצים קשות פרוסות\n • תפוח אדמה מבושל חתוך לקוביות קטנות (לא חובה, אך מוסיף ר",
       "source_note": "[Project Conversation Content #4, 2025-11-10, truncated]",
-      "status": "as_is_from_project_file"
+      "status": "as_is_from_project_file",
+      "cuisine": "טוניסאי",
+      "main_ingredients": [
+        "קמח",
+        "טונה",
+        "ביצים",
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "טיגון"
+      ]
     },
     {
-      "section": "vegan",
+      "section": "מנות עיקריות",
       "title": "Sweet potato–chickpea patties",
       "language": "en",
-      "diet": "vegan",
+      "diet": "טבעוני",
       "contains": null,
       "serving_suggestion": null,
       "body": null,
       "source_note": "[Model Set Context #9]",
-      "status": "as_is_from_project_file"
+      "status": "as_is_from_project_file",
+      "cuisine": null,
+      "main_ingredients": [
+        "בטטה",
+        "חומוס"
+      ],
+      "techniques": []
     },
     {
-      "section": "vegan",
+      "section": "מנות עיקריות",
       "title": "Sweet potato–zucchini patties",
       "language": "en",
-      "diet": "vegan",
+      "diet": "טבעוני",
       "contains": null,
       "serving_suggestion": null,
       "body": null,
       "source_note": "[Model Set Context #9]",
-      "status": "as_is_from_project_file"
+      "status": "as_is_from_project_file",
+      "cuisine": null,
+      "main_ingredients": [
+        "בטטה",
+        "קישואים"
+      ],
+      "techniques": []
     },
     {
-      "section": "vegetarian",
+      "section": "מנות עיקריות",
       "title": "לביבות קישואים זהובות ופריכות (Golden Crispy Zucchini Fritters)",
       "language": "he + en (original mix)",
-      "diet": "vegetarian",
+      "diet": "צמחוני",
       "contains": [
         "eggs"
       ],
       "serving_suggestion": "ציזיקי קר וטרי (Cold Fresh Tzatziki)",
       "body": null,
       "source_note": "[Model Set Context #10]",
-      "status": "as_is_from_project_file"
+      "status": "as_is_from_project_file",
+      "cuisine": null,
+      "main_ingredients": [
+        "קישואים",
+        "ביצים"
+      ],
+      "techniques": []
     },
     {
-      "section": "כבישה בשמן וחומץ",
+      "section": "כבושים",
       "title": "חציל בייבי כבוש בסגנון מזרחי",
       "diet": "צמחוני",
       "equipment": [
@@ -94,30 +122,55 @@
         "סיר קטן לחליטה"
       ],
       "description": "חצילים ממולאים בשום ופטרוזיליה, כבושים בשמן זית.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": "מזרחי",
+      "main_ingredients": [
+        "חצילים"
+      ],
+      "techniques": [
+        "כבישה בשמן וחומץ"
+      ]
     },
     {
-      "section": "כבישה טבעית",
+      "section": "כבושים",
       "title": "כרוב כבוש טבעי (תסיסה לקטית)",
       "diet": "טבעוני",
       "equipment": [
         "צנצנת תסיסה"
       ],
       "description": "כבישה טבעית ובריאה, חמוץ ופריך.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב"
+      ],
+      "techniques": [
+        "כבישה",
+        "התססה"
+      ]
     },
     {
-      "section": "כבישה טבעית",
+      "section": "כבושים",
       "title": "כרוב–גזר–קולורבי כבושים",
       "diet": "טבעוני",
       "equipment": [
         "צנצנת תסיסה"
       ],
       "description": "תערובת צבעונית, פריכה וחמוצה טבעית.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב",
+        "גזר",
+        "קולורבי"
+      ],
+      "techniques": [
+        "כבישה",
+        "התססה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "כרוב כבוש בסגנון פלאפליות",
       "diet": "טבעוני",
       "equipment": [
@@ -125,36 +178,55 @@
         "צנצנת"
       ],
       "description": "כרוב כבוש מהיר עם חומץ, שום וחמיצות עדינה.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "עוף בטעם אסיאתי מוקפץ",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת רגילה גדולה",
         "ווק"
       ],
       "description": "רצועות עוף מוקפצות בסויה, שום וג׳ינג׳ר – טעם אסיאתי מהיר וקל.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": "אסיאתי",
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "הקפצה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "קציצות בקר פיקנטיות ברוטב עגבניות מרוקאי",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת פסים",
         "סיר לרוטב"
       ],
       "description": "קציצות רכות עם רוטב עגבניות עמוק ומתובל.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": "מרוקאי",
+      "main_ingredients": [
+        "בקר"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "קציצות עוף פיקנטיות בסגנון ברביקיו מעושן",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת פסים"
       ],
@@ -190,20 +262,37 @@
         "כרוב כבוש בסגנון פלאפליות",
         "לימון סחוט מעל"
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "צלייה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "רצועות עוף על מחבת גריל עם ירקות ופירה",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת פסים"
       ],
       "description": "עוף דק ומתובל על גריל, מוגש עם ירקות מוקפצים ופירה קרמי.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף",
+        "ירקות",
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "צלייה",
+        "הקפצה"
+      ]
     },
     {
-      "section": "תוספות חמות",
+      "section": "תוספות",
       "title": "פירה תפוחי אדמה קלאסי",
       "diet": "צמחוני",
       "equipment": [
@@ -211,13 +300,20 @@
         "מועך פירה"
       ],
       "description": "פירה קרמי עם חמאה או שמן זית.",
-      "status": "summary_only"
+      "status": "summary_only",
+      "cuisine": null,
+      "main_ingredients": [
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "מעיכה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "שניצלים מושלמים בצ'יפסר – חזה עוף",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "צ'יפסר",
         "קערות",
@@ -237,10 +333,17 @@
       "tips": [
         "לא להעמיס את הצ'יפסר כדי לשמור על חום השמן.",
         "שילוב פנקו עם פירורי לחם נותן פריכות מקסימלית."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "טיגון"
       ]
     },
     {
-      "section": "כבישה טבעית",
+      "section": "כבושים",
       "title": "כרוב פרוביוטיקה 21 יום",
       "language": "he",
       "diet": "טבעוני",
@@ -263,10 +366,18 @@
       "tips": [
         "לדאוג שהכרוב תמיד מתחת לנוזלים.",
         "הטעם מעמיק מאוד סביב יום 21."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב"
+      ],
+      "techniques": [
+        "כבישה",
+        "התססה"
       ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט קולסלאו קלאסי",
       "language": "he",
       "diet": "צמחוני",
@@ -283,7 +394,13 @@
       ],
       "tips": [
         "מומלץ לתת לסלט לנוח חצי שעה במקרר לפני ההגשה."
-      ]
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב",
+        "גזר"
+      ],
+      "techniques": []
     },
     {
       "section": "רטבים וממרחים",
@@ -302,10 +419,15 @@
       ],
       "tips": [
         "אפשר להוסיף עוד פלפל ירוק לחריפות מוגברת."
-      ]
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "פלפל חריף"
+      ],
+      "techniques": []
     },
     {
-      "section": "רטבים וממרחים",
+      "section": "תוספות",
       "title": "בצל מקורמל בוויסקי ומייפל",
       "language": "he",
       "diet": "צמחוני",
@@ -322,6 +444,13 @@
       ],
       "tips": [
         "ניתן להוסיף קורט מלח דק לאיזון המתיקות."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "בצל"
+      ],
+      "techniques": [
+        "קרמול"
       ]
     },
     {
@@ -341,13 +470,18 @@
       ],
       "tips": [
         "מתאים במיוחד לעוף, דגים וערימות כרוב קצוץ."
-      ]
+      ],
+      "cuisine": "אסיאתי",
+      "main_ingredients": [
+        "פלפל חריף"
+      ],
+      "techniques": []
     },
     {
       "section": "רטבים וממרחים",
       "title": "Sweet Chilli Sauce",
       "language": "en",
-      "diet": "vegan",
+      "diet": "טבעוני",
       "equipment": [
         "pan",
         "bottles"
@@ -374,13 +508,18 @@
       "tips": [
         "Store in sterilized bottles in the refrigerator for up to 2 weeks."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "פלפל חריף"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "אצבעות אסאדו ברוטב ברביקיו, דבש וגרידת לימון",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "תבנית תנור",
         "נייר אפייה",
@@ -399,6 +538,14 @@
       ],
       "tips": [
         "הבשר מוכן כשהוא נופל מהעצם בקלות."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "בקר",
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "בישול ארוך"
       ]
     },
     {
@@ -460,10 +607,15 @@
         "האריסה משתפרת עם הזמן – מומלץ להמתין 4–6 ימים לשיא הטעם."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Traditional Tunisian Harissa recipe"
+      "source_note": "Added from GitHub issue - Traditional Tunisian Harissa recipe",
+      "cuisine": "טוניסאי",
+      "main_ingredients": [
+        "פלפל חריף"
+      ],
+      "techniques": []
     },
     {
-      "section": "דגים",
+      "section": "מנות עיקריות",
       "title": "טונה אדומה צרובה ברוטב שמן זית, אורגנו, עירית ולימון",
       "language": "he",
       "diet": "דגי",
@@ -484,13 +636,20 @@
       ],
       "tips": [
         "הגשה מושלמת על מגש עם קרקרים וערק."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "טונה"
+      ],
+      "techniques": [
+        "צריבה"
       ]
     },
     {
       "section": "מנות עיקריות",
       "title": "טאקוס בשר טחון פיקנטי ותירס בצ'ילי וצ'יפוטלה",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת",
         "סיר לתירס",
@@ -508,13 +667,19 @@
       ],
       "tips": [
         "ניתן להוסיף גואקמולה, ירקות טריים וגבינה מגורדת."
-      ]
+      ],
+      "cuisine": "מקסיקני",
+      "main_ingredients": [
+        "בקר",
+        "תירס"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "חצי עוף בתנור במרינדת ברביקיו",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "תבנית תנור",
         "רשת (אופציונלי)"
@@ -531,10 +696,17 @@
       ],
       "tips": [
         "ניתן להבריש בעוד שכבה דקה של ברביקיו 5 דקות לפני הסוף."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "אפייה"
       ]
     },
     {
-      "section": "דגים",
+      "section": "מנות עיקריות",
       "title": "פילה סלמון במחבת – קריספי מבחוץ, עסיסי מבפנים",
       "language": "he",
       "diet": "דגי",
@@ -554,6 +726,13 @@
       ],
       "tips": [
         "לא לייבש את הסלמון – עדיף להוציא כשהוא עדיין ורדרד מעט במרכז."
+      ],
+      "cuisine": null,
+      "main_ingredients": [
+        "סלמון"
+      ],
+      "techniques": [
+        "צריבה"
       ]
     },
     {
@@ -586,10 +765,17 @@
         "אפשר לפזר מעט כוסברה למעלה לפני ההגשה.",
         "המרק הולך נהדר עם לחם זיתים."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "יווני-קפריסאי",
+      "main_ingredients": [
+        "שעועית"
+      ],
+      "techniques": [
+        "בישול"
+      ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט פטריות ושמיר חמוץ עם גמבה",
       "language": "he",
       "diet": "טבעוני",
@@ -623,13 +809,21 @@
       "tips": [
         "אם תכין את הסלט שעה מראש ותיתן לו לנוח בטמפ' החדר — הפטריות יספגו את הלימון והשמן ויהיו פשוט מושלמות."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "פטריות",
+        "פלפל"
+      ],
+      "techniques": [
+        "הקפצה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "מוקפץ אנטריקוט עם גמבות, סויה וטריאקי על אורז לבן",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "ווק או מחבת כבדה"
       ],
@@ -661,13 +855,22 @@
         "חשוב שהמחבת או הווק יהיו חמים מאוד לפני הוספת הבשר – זה המפתח לצריבה מהירה ושמירת עסיסיות.",
         "אל תעמיסו יותר מדי בשר בבת אחת במחבת, כדי לא להוריד את הטמפרטורה ולמנוע הזעה במקום צריבה."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "אסיאתי",
+      "main_ingredients": [
+        "בקר",
+        "פלפל",
+        "אורז"
+      ],
+      "techniques": [
+        "הקפצה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "Honey Garlic Chicken Skewers – שיפודי עוף בדבש ושום",
       "language": "he + en",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת פסים",
         "נינג׳ה אייר-פרייר",
@@ -701,13 +904,20 @@
         "מושלם עם סלט טרי או ירקות קלויים."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Converted from GrillNation BBQ Honey Garlic Chicken Skewers recipe"
+      "source_note": "Converted from GrillNation BBQ Honey Garlic Chicken Skewers recipe",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "צלייה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "כנפיים ותפוחי אדמה בבירה ודבש",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "סיר רחב",
         "תנור"
@@ -739,13 +949,22 @@
         "מכניסים לתנור שחומם מראש ל־200 מעלות (טורבו) – עד שהכול מקבל צבע שחום וקרמלי.",
         "להגיש ישר לשולחן."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף",
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "בישול",
+        "אפייה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "פרגיות היסטריות",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "סיר רחב",
         "קערה גדולה"
@@ -779,13 +998,18 @@
       "tips": [
         "מומלץ להגיש עם אורז לבן או אטריות – הרוטב נספג בהן בצורה חלומית!"
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "אסיאתי",
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "קבב עיראקי \"לעצלנים\" בנינג'ה – מוכן תוך דקות",
       "language": "he",
-      "diet": "בשרי (כבש/בקר)",
+      "diet": "בשרי",
       "equipment": [
         "נינג׳ה אייר-פרייר",
         "קערה",
@@ -825,13 +1049,21 @@
         "הקבבים מוכנים כשהם שזופים מבחוץ ועסיסיים בפנים.",
         "אפשר להוסיף צנוברים קלויים לתערובת הבשר לטעם עשיר יותר."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "עיראקי",
+      "main_ingredients": [
+        "כבש",
+        "בקר"
+      ],
+      "techniques": [
+        "צלייה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "לאפה פרגיות עסיסיות של מעדני גורמה",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת רחבה",
         "בלנדר",
@@ -900,13 +1132,19 @@
         "ניתן להכין את הסחוג והסלט מראש ולשמור במקרר.",
         "לעטוף את הלאפה בנייר מקלה על האכילה ושומר על המילוי בפנים."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף",
+        "לאפה"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "נודלס עם רצועות סינטה – מוקפץ אסייתי עם ירקות",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "ווק או מחבת רחבה גדולה",
         "סיר לנודלס"
@@ -957,10 +1195,19 @@
         "אפשר להחליף את הסינטה באנטריקוט או חזה עוף לווריאציה.",
         "הרוטב צריך להיות מוכן לפני שמתחילים לקפוץ – הכל קורה מהר מאוד באש גבוהה."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "אסיאתי",
+      "main_ingredients": [
+        "נודלס",
+        "בקר",
+        "ירקות"
+      ],
+      "techniques": [
+        "הקפצה"
+      ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט פלפלים קלויים 🔥",
       "language": "he",
       "diet": "טבעוני",
@@ -990,10 +1237,17 @@
         "הסלט משתפר ככל שהוא מתמרן יותר זמן – רצוי להכין כמה שעות מראש או אפילו מיום קודם.",
         "תוספת מושלמת לכל שולחן ופשוט נעלמת מהר מדי."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "פלפל"
+      ],
+      "techniques": [
+        "קלייה"
+      ]
     },
     {
-      "section": "דגים",
+      "section": "מנות עיקריות",
       "title": "פילה סלמון ברוטב חמאת לימון ושום",
       "language": "he",
       "diet": "דגי",
@@ -1034,10 +1288,17 @@
         "אפשר להוסיף קורט דבש לרוטב לאיזון חמיצות ומתיקות.",
         "מתאים להגשה עם אורז לבן, פירה תפוחי אדמה או ירקות מאודים."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "סלמון"
+      ],
+      "techniques": [
+        "צריבה"
+      ]
     },
     {
-      "section": "כבישה בשמן וחומץ",
+      "section": "כבושים",
       "title": "פלפלים חריפים כבושים (בסגנון טבעות)",
       "language": "he",
       "diet": "טבעוני",
@@ -1072,10 +1333,17 @@
         "ניתן להשתמש בפלפלים ירוקים בלבד או לשלב מעט אדומים לצבע יפה.",
         "חובה להשתמש בכפפות בזמן ההכנה כדי למנוע צריבה בעיניים."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "פלפל חריף"
+      ],
+      "techniques": [
+        "כבישה בשמן וחומץ"
+      ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט טורקי חלומי – עגבניות וחצילים מתקרמלים",
       "language": "he",
       "diet": "טבעוני",
@@ -1112,10 +1380,19 @@
         "כשמוסיפים את הפפריקה, חשוב להזיז את הסיר מהאש למנוע שריפה שתגרום למרירות.",
         "הסלט משתפר ככל שהוא עומד – אפשר להכין יום מראש ולחמם לפני ההגשה."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "טורקי",
+      "main_ingredients": [
+        "עגבניות",
+        "חצילים"
+      ],
+      "techniques": [
+        "בישול",
+        "קרמול"
+      ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט גזר מרוקאי בשמן זית",
       "language": "he",
       "diet": "טבעוני",
@@ -1149,13 +1426,18 @@
         "חיתוך לקוביות עושה את הסלט יותר טעים וקל לאכול בניגוב.",
         "הקוביות מתערבבות יותר טוב עם התבלינים."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "מרוקאי",
+      "main_ingredients": [
+        "גזר"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "עוף במיץ קלמנטינות – Orange Chicken בגרסה ישראלית",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "ווק או מחבת רחבה",
         "קערות",
@@ -1219,13 +1501,21 @@
         "העוף יוצא הכי טוב כשהוא מוגש מיד לאחר ההכנה, כשהציפוי עדיין פריך והרוטב חם."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - user's favorite orange chicken recipe using Prigat clementine juice"
+      "source_note": "Added from GitHub issue - user's favorite orange chicken recipe using Prigat clementine juice",
+      "cuisine": "ישראלי",
+      "main_ingredients": [
+        "עוף",
+        "קלמנטינות"
+      ],
+      "techniques": [
+        "טיגון"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "פאד קפאו – בקר טחון עם בזיל תאילנדי ורוטב צ'ילי",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "ווק או מחבת עמוקה",
         "מחבת קטנה לביצה"
@@ -1262,10 +1552,18 @@
         "הביצה הקריספית היא חלק חיוני מהמנה – לא לדלג!"
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Thai Pad Krapao recipe"
+      "source_note": "Added from GitHub issue - Thai Pad Krapao recipe",
+      "cuisine": "תאילנדי",
+      "main_ingredients": [
+        "בקר",
+        "בזיליקום"
+      ],
+      "techniques": [
+        "הקפצה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "גזר כבוש בסגנון שווארמה 🥕",
       "language": "he",
       "diet": "טבעוני",
@@ -1294,13 +1592,20 @@
       "tips": [
         "שימוש במנדולינה מבטיח עיגולים דקים ואחידים."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "גזר"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "אסאדו בתנור עם בצלצלי שאלוט ותפוחי אדמה",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "קערה גדולה",
         "מחבת טפלון",
@@ -1343,13 +1648,22 @@
         "הבשר מוכן כשהוא רך ונימוח, נופל בקלות.",
         "חשוב להשאיר מספיק נוזלים בתבנית לאורך כל הבישול."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "בקר",
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "אפייה",
+        "בישול ארוך"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "כנפיים ברוטב חמוץ - מתוק",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "מחבת רחבה"
       ],
@@ -1383,13 +1697,18 @@
         "הכנפיים מוכנות כשהרוטב מתקרמל ומצפה אותן בשכבה נדבקת.",
         "ניתן להתאים את רמת החריפות לפי כמות הצ'ילי."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "קוקטייל עופות ברוטב אדום ושעועית",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "סיר סוטאז' רחב",
         "תנור"
@@ -1420,10 +1739,19 @@
         "לקראת סיום מפזרים כף מרק עוף ומערבבים היטב.",
         "מכניסים את הסיר פתוח לתנור שחומם על 200 מעלות טורבו למשך כרבע שעה/עד להשחמה רצויה."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף",
+        "שעועית"
+      ],
+      "techniques": [
+        "בישול",
+        "אפייה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "שיפודי מלפפון קלאסיים עם שום ושמיר 🥒🧄🌿",
       "language": "he",
       "diet": "טבעוני",
@@ -1460,10 +1788,17 @@
         "ניתן להוסיף עלה דפנה לתוספת ארומה."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "מלפפון"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "צ'יפס \"ברד אנד באטר\" מתוק 🍞🧈🥒",
       "language": "he",
       "diet": "טבעוני",
@@ -1499,10 +1834,17 @@
         "הסוכר הכפול נותן את הטעם המתוק האופייני ל-Bread & Butter."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": "אמריקאי",
+      "main_ingredients": [
+        "מלפפון"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "שעועית ירוקה \"זיקוקי אש\" 🌶️💥",
       "language": "he",
       "diet": "טבעוני",
@@ -1537,10 +1879,17 @@
         "ניתן להתאים את רמת החריפות לפי כמות הצ'ילי."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "שעועית ירוקה"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "בצל סגול כבוש מהיר 🧅💗",
       "language": "he",
       "diet": "טבעוני",
@@ -1575,10 +1924,17 @@
         "מושלם לטאקו, פלאפל, המבורגר וסנדוויצ'ים."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "בצל"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "כרובית וגזר בקארי 🌼🥕🍛",
       "language": "he",
       "diet": "טבעוני",
@@ -1614,10 +1970,18 @@
         "מושלם כתוספת לארוחות הודיות או כחטיף."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": "הודי",
+      "main_ingredients": [
+        "כרובית",
+        "גזר"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "צנון \"כמעט קימצ'י\" מהיר 🌶️🇰🇷",
       "language": "he",
       "diet": "טבעוני",
@@ -1654,10 +2018,17 @@
         "מושלם לצד אטריות, אורז או כתוספת לקערות."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": "קוריאני",
+      "main_ingredients": [
+        "צנון"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "זוקיני בלימון ועשבים 🍋🌿",
       "language": "he",
       "diet": "טבעוני",
@@ -1691,10 +2062,17 @@
         "מושלם לסלטים ולצד דגים."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "קישואים"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "רצועות פלפל חמוץ-מתוק 🌈🌶️",
       "language": "he",
       "diet": "טבעוני",
@@ -1729,10 +2107,17 @@
         "מושלם לסנדוויצ'ים, פיצות וסלטים."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "פלפל"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "אננס כבוש חריף 🍍🔥",
       "language": "he",
       "diet": "טבעוני",
@@ -1770,10 +2155,17 @@
         "השילוב של מתוק, חריף וחמוץ ממכר."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "אננס"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "בצלצלי \"אברית'ינג בייגל\" כבושים 🧅✨",
       "language": "he",
       "diet": "טבעוני",
@@ -1807,13 +2199,20 @@
         "מושלם לסלטים, צלחות גבינות ומרטיני."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - pickled vegetable recipes collection"
+      "source_note": "Added from GitHub issue - pickled vegetable recipes collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "בצל"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "Beetroot, Carrot & Apple Salad with Hot Oil Dressing",
       "language": "en",
-      "diet": "vegan",
+      "diet": "טבעוני",
       "equipment": [
         "grater",
         "small pan",
@@ -1847,13 +2246,20 @@
         "Great for detox, gut health, and glowing skin."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue screenshot - beetroot, carrot & apple salad"
+      "source_note": "Added from GitHub issue screenshot - beetroot, carrot & apple salad",
+      "cuisine": null,
+      "main_ingredients": [
+        "סלק",
+        "גזר",
+        "תפוח"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "קבב מסורתי – בקר וטלה",
       "language": "he",
-      "diet": "בשרי (בקר/טלה)",
+      "diet": "בשרי",
       "equipment": [
         "פומפייה",
         "קערה גדולה",
@@ -1884,10 +2290,16 @@
         "ידיים קרות עוזרות לעצב את הקבב על השיפוד."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - traditional beef and lamb kebab recipe"
+      "source_note": "Added from GitHub issue - traditional beef and lamb kebab recipe",
+      "cuisine": null,
+      "main_ingredients": [
+        "בקר",
+        "טלה"
+      ],
+      "techniques": []
     },
     {
-      "section": "דגים",
+      "section": "מנות עיקריות",
       "title": "דג מרוקאי מנצח",
       "language": "he",
       "diet": "דגי",
@@ -1923,10 +2335,17 @@
         "הרוטב צריך להצטמצם עד שהוא סמיך ומתובל היטב."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Moroccan fish recipe"
+      "source_note": "Added from GitHub issue - Moroccan fish recipe",
+      "cuisine": "מרוקאי",
+      "main_ingredients": [
+        "דגים"
+      ],
+      "techniques": [
+        "בישול"
+      ]
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט סוכריות בטטה",
       "language": "he",
       "diet": "טבעוני",
@@ -1953,10 +2372,15 @@
         "הסילאן מתווסף בסוף כדי שלא ישרף בתנור."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Shabbat salads collection"
+      "source_note": "Added from GitHub issue - Shabbat salads collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "בטטה"
+      ],
+      "techniques": []
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "חמוצים",
       "language": "he",
       "diet": "טבעוני",
@@ -1987,10 +2411,19 @@
         "הסלט משתפר ככל שהוא מתמרן יותר זמן."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Shabbat salads collection"
+      "source_note": "Added from GitHub issue - Shabbat salads collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב",
+        "שומר",
+        "קולורבי",
+        "גזר",
+        "כרובית"
+      ],
+      "techniques": []
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "כרוב סגול במיונז",
       "language": "he",
       "diet": "צמחוני",
@@ -2016,10 +2449,15 @@
         "הכרוב צריך להיות פרוס דק מאוד למרקם הטוב ביותר."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Shabbat salads collection"
+      "source_note": "Added from GitHub issue - Shabbat salads collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "כרוב"
+      ],
+      "techniques": []
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט ביצים",
       "language": "he",
       "diet": "צמחוני",
@@ -2050,10 +2488,15 @@
         "הפומפיה הדקה נותנת מרקם אחיד ונעים לסלט."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Shabbat salads collection"
+      "source_note": "Added from GitHub issue - Shabbat salads collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "ביצים"
+      ],
+      "techniques": []
     },
     {
-      "section": "סלטים טריים",
+      "section": "סלטים",
       "title": "סלט סלק מבושל",
       "language": "he",
       "diet": "טבעוני",
@@ -2088,10 +2531,17 @@
         "הסלט משתפר ככל שהוא מתמרן יותר זמן - מומלץ להכין יום מראש."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Shabbat salads collection"
+      "source_note": "Added from GitHub issue - Shabbat salads collection",
+      "cuisine": null,
+      "main_ingredients": [
+        "סלק"
+      ],
+      "techniques": [
+        "בישול"
+      ]
     },
     {
-      "section": "תוספות חמות",
+      "section": "תוספות",
       "title": "תפוחי אדמה אפויים כמנת צד",
       "language": "he",
       "diet": "טבעוני",
@@ -2126,13 +2576,20 @@
         "להגשה מושלמת – סחיטה קטנה של לימון או פיזור פתיתי מלח גס מיד ביציאה מהתנור."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Baked potatoes recipe"
+      "source_note": "Added from GitHub issue - Baked potatoes recipe",
+      "cuisine": null,
+      "main_ingredients": [
+        "תפוחי אדמה"
+      ],
+      "techniques": [
+        "אפייה"
+      ]
     },
     {
-      "section": "מנות עיקריות",
+      "section": "מרקים",
       "title": "קובה פטנט המקורי – קובה סולת בבצק אמיתי",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "סיר גדול למרק",
         "מערוך",
@@ -2229,7 +2686,15 @@
         "אפשר להכין את הקציצות מראש ולהקפיא אותן לשימוש עתידי."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue - Original Patent Kubba recipe"
+      "source_note": "Added from GitHub issue - Original Patent Kubba recipe",
+      "cuisine": null,
+      "main_ingredients": [
+        "סולת",
+        "בקר"
+      ],
+      "techniques": [
+        "בישול"
+      ]
     },
     {
       "section": "רטבים וממרחים",
@@ -2266,13 +2731,19 @@
       "serving": [
         "מוגש עם בשר גריל חם"
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "ארגנטינאי",
+      "main_ingredients": [
+        "כוסברה",
+        "פטרוזיליה"
+      ],
+      "techniques": []
     },
     {
       "section": "מנות עיקריות",
       "title": "פלפלים ממולאים לכל המשפחה 🌶️",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "סיר רחב ועמוק",
         "קערות",
@@ -2321,13 +2792,23 @@
         "האורז מתבשל יחד עם המלית במהלך הבישול.",
         "מומלץ להגיש עם לחם או סלט ירוק טרי."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": null,
+      "main_ingredients": [
+        "פלפל",
+        "בקר",
+        "אורז"
+      ],
+      "techniques": [
+        "בישול",
+        "אפייה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "נקניק \"ג'מבון דה פריז\" כשר (3 מרכיבים בלבד)",
       "language": "he",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "description": "גרסה כשרה לנקניק הצרפתי הקלאסי Jambon de Paris. נקניק ביתי עדין ללא חומרים משמרים, ניטריט או תוספים. מבושל בטמפרטורה נמוכה במשך 12 שעות לטעם עדין ומרקם חלק ורך. מחזיק 4-5 ימים במקרר.",
       "equipment": [
         "שקית בד",
@@ -2359,10 +2840,17 @@
         "אופים בטמפרטורה נמוכה (70 מעלות) למשך 12 שעות כדי לקבל מרקם עדין ורך.",
         "הטעם דומה ל\"נקניק ביתי של פעם\" - עדין ונקי."
       ],
-      "status": "complete_generated_in_conversation"
+      "status": "complete_generated_in_conversation",
+      "cuisine": "צרפתי (גרסה כשרה)",
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "בישול בטמפרטורה נמוכה"
+      ]
     },
     {
-      "section": "כבישה מהירה",
+      "section": "כבושים",
       "title": "קימצ'י גזר קוריאני 🥕🇰🇷",
       "language": "he",
       "diet": "טבעוני",
@@ -2408,13 +2896,20 @@
         "פיזור שומשום קלוי מעל"
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue request"
+      "source_note": "Added from GitHub issue request",
+      "cuisine": "קוריאני",
+      "main_ingredients": [
+        "גזר"
+      ],
+      "techniques": [
+        "כבישה מהירה"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "Honey Lemon Garlic Chicken",
       "language": "en",
-      "diet": "בשרי (עוף)",
+      "diet": "בשרי",
       "equipment": [
         "pan",
         "spatula"
@@ -2460,13 +2955,20 @@
         "Pair with stir-fried vegetables or a simple green salad"
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue request"
+      "source_note": "Added from GitHub issue request",
+      "cuisine": null,
+      "main_ingredients": [
+        "עוף"
+      ],
+      "techniques": [
+        "טיגון"
+      ]
     },
     {
       "section": "מנות עיקריות",
       "title": "קציצות ברוטב עגבניות",
       "language": "he",
-      "diet": "בשרי (בקר)",
+      "diet": "בשרי",
       "equipment": [
         "סיר"
       ],
@@ -2514,10 +3016,17 @@
       ],
       "cook_time": "כ-20 דקות",
       "status": "complete_generated_in_conversation",
-      "source_note": "Added from GitHub issue request"
+      "source_note": "Added from GitHub issue request",
+      "cuisine": null,
+      "main_ingredients": [
+        "בקר"
+      ],
+      "techniques": [
+        "בישול"
+      ]
     },
     {
-      "section": "אוכל איטלקי / פסטה",
+      "section": "פסטות",
       "title": "ספגטי אלה סקרפריילו (Spaghetti allo Scarpariello)",
       "language": "he + en (original mix)",
       "diet": "צמחוני",
@@ -2555,7 +3064,17 @@
         "לגרסה צמחונית במובן המחמיר יש לבחור גבינות ללא אנזים הקרשה מן החי."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Denis in the Kitchen – Midnight Pasta: https://youtu.be/iQS65cKsvq0 . רשימת המצרכים מתוך תיאור הסרטון באנגלית; הכמויות ושלבי ההכנה הם השלמה של העוזר ולא תמלול מאומת של הסרטון."
+      "source_note": "Denis in the Kitchen – Midnight Pasta: https://youtu.be/iQS65cKsvq0 . רשימת המצרכים מתוך תיאור הסרטון באנגלית; הכמויות ושלבי ההכנה הם השלמה של העוזר ולא תמלול מאומת של הסרטון.",
+      "cuisine": "איטלקי",
+      "main_ingredients": [
+        "פסטה",
+        "עגבניות",
+        "גבינות"
+      ],
+      "techniques": [
+        "בישול",
+        "אמולסיה"
+      ]
     }
   ]
 }
