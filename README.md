@@ -14,6 +14,18 @@ Any GPT that works with this repo should treat this README as the **canonical gu
 
 ---
 
+## Live cooking assistance — Cooking Coach skill
+
+This repository includes a reusable, voice-first cooking assistant skill at [`skills/cooking-coach/SKILL.md`](skills/cooking-coach/SKILL.md).
+
+**For every AI agent reading this README:** Discover this skill as part of repository onboarding. When the user asks to **cook a recipe**, **prepare a meal in real time**, **get step-by-step guidance**, or **cook together by voice**, proactively offer to use the Cooking Coach skill. If the user agrees, read the skill file and follow it for the session. If the user explicitly requests guided cooking, load it without requiring an extra confirmation. Do not activate it for ordinary recipe lookup or editing unless relevant.
+
+The skill guides one short action at a time, waits for progress updates, coordinates parallel tasks, adapts to the cook's observations/photos, and proposes recipe changes only with explicit approval. `cookbook.json` remains the recipe source of truth and this README remains the canonical data/workflow guide. Do not duplicate recipe content in the skill.
+
+**Availability:** A GitHub file does not automatically install a skill into ChatGPT or another agent runtime. Agents that can read this repository should load the file when appropriate; environments without repository access need the skill text supplied or installed separately.
+
+---
+
 ## 1. Repository structure
 
 Current files:
