@@ -442,7 +442,10 @@
         "גזר"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "mixing",
+        "dressing"
+      ]
     },
     {
       "section": "רטבים וממרחים",
@@ -467,7 +470,9 @@
         "פלפל חריף"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "blending"
+      ]
     },
     {
       "section": "תוספות",
@@ -522,7 +527,9 @@
         "פלפל חריף"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "blending"
+      ]
     },
     {
       "section": "רטבים וממרחים",
@@ -561,7 +568,10 @@
         "פלפל חריף"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "simmering",
+        "thickening"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -664,7 +674,10 @@
         "פלפל חריף"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "blending",
+        "roasting"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -729,7 +742,11 @@
         "תירס"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "frying",
+        "simmering",
+        "baking"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1082,7 +1099,12 @@
         "עוף"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "marinating",
+        "frying",
+        "simmering",
+        "sauce_reduction"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1221,7 +1243,13 @@
         "לאפה"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "marinating",
+        "searing",
+        "deep_frying",
+        "blending",
+        "mixing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1531,7 +1559,10 @@
         "גזר"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "boiling_or_simmering",
+        "dressing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1816,7 +1847,10 @@
         "עוף"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "frying",
+        "simmering"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -2402,7 +2436,10 @@
         "תפוח"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "hot_oil_dressing",
+        "mixing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -2446,7 +2483,10 @@
         "טלה"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "kneading",
+        "grilling"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -2531,7 +2571,9 @@
         "בטטה"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "baking"
+      ]
     },
     {
       "section": "סלטים",
@@ -2575,7 +2617,9 @@
         "כרובית"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "refrigerated_pickling"
+      ]
     },
     {
       "section": "סלטים",
@@ -2610,7 +2654,10 @@
         "כרוב"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "mixing",
+        "dressing"
+      ]
     },
     {
       "section": "סלטים",
@@ -2650,7 +2697,10 @@
         "ביצים"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "boiling_or_simmering",
+        "mixing"
+      ]
     },
     {
       "section": "סלטים",
@@ -2904,7 +2954,9 @@
         "פטרוזיליה"
       ],
       "techniques": [],
-      "technique_ids": []
+      "technique_ids": [
+        "mixing"
+      ]
     },
     {
       "section": "מנות עיקריות",
