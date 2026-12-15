@@ -118,6 +118,56 @@
       "id": "sauce_reduction",
       "label": "צמצום רוטב",
       "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "mixing",
+      "label": "ערבוב",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "blending",
+      "label": "טחינה בבלנדר או מעבד מזון",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "simmering",
+      "label": "בישול עדין",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "deep_frying",
+      "label": "טיגון עמוק",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "marinating",
+      "label": "השריה במרינדה",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "dressing",
+      "label": "תיבול וערבוב סלט",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "thickening",
+      "label": "הסמכת רוטב",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "kneading",
+      "label": "לישה",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "hot_oil_dressing",
+      "label": "תיבול בשמן חם",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "refrigerated_pickling",
+      "label": "כבישה קצרה בקירור",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
     }
   ],
   "classification_policy": {
