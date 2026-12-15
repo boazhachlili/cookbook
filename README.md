@@ -34,6 +34,16 @@ Inspect the actual source, distinguish observations from estimates, and present 
 
 ---
 
+## Genre-level cooking guidelines
+
+Reusable technique rules live in [`guidelines/`](guidelines/), separately from individual recipes in `cookbook.json` and from assistant skills in `skills/`.
+
+- [Pasta guidelines (Hebrew)](guidelines/pasta.md) — measured ingredients, pasta timing, finishing in the pan, and controlled cheese emulsions.
+
+**For every AI assistant:** Before planning or guiding a recipe, read the applicable genre guideline alongside the recipe and the Cooking Coach skill when cooking live. Genre guidelines are defaults; adapt quantities and techniques to the specific dish, and do not silently overwrite recipes. Add other genre files to this directory as needed.
+
+---
+
 ## 1. Repository structure
 
 Current files:
