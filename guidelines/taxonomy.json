@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "techniques": [
+    {
+      "id": "cheese_emulsion",
+      "label": "אמולסיית גבינה",
+      "definition": "Grated cheese is emulsified into the sauce with liquid/fat, not merely sprinkled as garnish.",
+      "positive_cues": [
+        "Grated cheese incorporated into sauce with pasta water",
+        "Cheese paste stirred into warm sauce off heat"
+      ],
+      "negative_cues": [
+        "Parmesan only sprinkled on plated pasta",
+        "Cream sauce with cheese only as garnish"
+      ]
+    },
+    {
+      "id": "pan_finish",
+      "label": "סיום בישול במחבת",
+      "definition": "Pasta is transferred before fully cooked and finished with sauce and pasta water."
+    },
+    {
+      "id": "sauteing",
+      "label": "טיגון קל",
+      "definition": "Ingredients cooked in a modest amount of fat in a pan."
+    }
+  ],
+  "classification_policy": {
+    "method": "Analyze ingredients AND preparation steps; infer technique from actions, not keywords alone.",
+    "ambiguous": "Ask or mark pending; do not silently assign.",
+    "unknown": "Propose new technique for review; do not invent IDs silently.",
+    "storage": "Use recipe.technique_ids for canonical IDs; retain legacy techniques strings for display/backward compatibility."
+  }
+}
