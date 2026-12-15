@@ -38,9 +38,10 @@ Inspect the actual source, distinguish observations from estimates, and present 
 
 Reusable technique rules live in [`guidelines/`](guidelines/), separately from individual recipes in `cookbook.json` and from assistant skills in `skills/`.
 
+- [Rule matching index](guidelines/rules.json) — structured mapping from recipe fields to applicable guidelines.
 - [Pasta guidelines (Hebrew)](guidelines/pasta.md) — measured ingredients, pasta timing, finishing in the pan, and controlled cheese emulsions.
 
-**For every AI assistant:** Before planning or guiding a recipe, read the applicable genre guideline alongside the recipe and the Cooking Coach skill when cooking live. Genre guidelines are defaults; adapt quantities and techniques to the specific dish, and do not silently overwrite recipes. Add other genre files to this directory as needed.
+**For every AI assistant:** On recipe creation, update, retrieval or live cooking, evaluate `guidelines/rules.json` against the recipe's structured fields (`section`, `techniques`, `main_ingredients`, `ingredients`), load every matching guideline, and apply it alongside the recipe and the Cooking Coach skill when cooking live. For new recipes, classify techniques and ingredients before matching; re-evaluate after edits. If classification is ambiguous, ask rather than silently infer. A grated-cheese garnish alone does not trigger cheese-sauce rules. Genre guidelines are defaults; adapt quantities and techniques to the specific dish, and do not silently overwrite recipes. Add other genre files to this directory as needed.
 
 ---
 
