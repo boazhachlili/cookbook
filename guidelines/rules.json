@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "description": "Recipe-to-guideline matching rules. All matching guidelines apply; never infer cheese from section alone.",
+  "version": 2,
+  "description": "Match canonical technique IDs, not ingredient text. Multiple rules may match.",
   "rules": [
     {
       "id": "pasta-grated-cheese",
@@ -12,41 +12,27 @@
             "equals": "פסטות"
           },
           {
-            "any": [
-              {
-                "field": "techniques",
-                "contains": "אמולסיה עם גבינה"
-              },
-              {
-                "field": "techniques",
-                "contains": "רוטב גבינה"
-              },
-              {
-                "field": "main_ingredients",
-                "contains_any": [
-                  "פרמזן",
-                  "גרנה פדנו",
-                  "פקורינו",
-                  "גבינה מגורדת"
-                ]
-              },
-              {
-                "field": "ingredients",
-                "text_contains_any": [
-                  "פרמזן",
-                  "גרנה פדנו",
-                  "פקורינו",
-                  "גבינה מגורדת",
-                  "Parmigiano",
-                  "Parmesan",
-                  "Pecorino"
-                ]
-              }
-            ]
+            "field": "technique_ids",
+            "contains": "cheese_emulsion"
           }
         ]
-      },
-      "note": "Apply cheese/emulsion instructions only when grated cheese is part of the sauce, not merely an optional garnish. Ambiguous cases require explicit classification."
+      }
+    },
+    {
+      "id": "pasta-pan-finish",
+      "guideline": "guidelines/pasta.md",
+      "match": {
+        "all": [
+          {
+            "field": "section",
+            "equals": "פסטות"
+          },
+          {
+            "field": "technique_ids",
+            "contains": "pan_finish"
+          }
+        ]
+      }
     }
   ]
 }
