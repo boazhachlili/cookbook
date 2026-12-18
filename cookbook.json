@@ -3354,6 +3354,69 @@
         "לגרסה חלבית בלבד: לכל מנה שוקלים ומגררים מראש 15 גרם גבינה קשה בסגנון פרמזן (לגרסה צמחונית מחמירה, גבינה עם אנזים הקרשה שאינו מן החי). מערבבים את הגבינה עם 15 גרם מי פסטה חמימים, לא רותחים, למשחה. לאחר סיום הבישול והפרדת המנה הטבעונית, מכבים את האש, ממתינים שהבעבוע ייפסק, מוסיפים את המשחה למנה החלבית תוך ערבוב ומדללים בעוד 5–10 גרם מי פסטה לפי הצורך. הגרסה החלבית מכילה חלב ואינה טבעונית; משתמשים בכלים נפרדים בעת הצורך.",
         "את פירורי הלחם מוסיפים רק בצלחת כדי לשמור על הפריכות; בגרסה החלבית אפשר להפחית את כמותם."
       ]
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "צמחוני",
+      "main_ingredients": [
+        "פסטה",
+        "קישואים",
+        "לימון",
+        "פרמזן",
+        "בזיליקום"
+      ],
+      "techniques": [
+        "טיגון עדין",
+        "טחינה למחית",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "title": "Creamy Zucchini and Lemon Pasta (Pasta alla crema di zucchine e limone)",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "milk"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "בלנדר או בלנדר מוט",
+        "פומפייה",
+        "משקל מטבח",
+        "קערה קטנה"
+      ],
+      "description": "Silky Italian-style pasta with blended zucchini, lemon zest, basil and a Parmesan emulsion, without cream. Serves 3–4. Prep: 10 minutes; cook: around 20 minutes. Vegan variation included.",
+      "ingredients": [
+        "360 g dry spaghetti or linguine (egg-free for the vegan variation)",
+        "600 g zucchini, sliced into 3 mm rounds",
+        "40 g extra-virgin olive oil",
+        "6 g garlic (about 1 large clove), lightly crushed",
+        "5 g finely grated lemon zest (about 1 large lemon; no white pith)",
+        "80 g finely grated Parmesan, plus 10 g optional for serving",
+        "15 g fresh basil leaves",
+        "3 L water and 24 g salt for cooking the pasta",
+        "300 g reserved starchy pasta water: 90 g for blending, 50 g for the cheese paste, 60 g initially for finishing in the pan, and the remainder for adjustments",
+        "1–2 g salt for the zucchini, adjusted to taste"
+      ],
+      "steps": [
+        "Bring 3 L of water to a boil, add 24 g salt, and prepare all the ingredients: weigh and grate the cheese, zest the lemon, and slice the zucchini.",
+        "Heat 40 g olive oil in a wide skillet over medium heat. Add the crushed garlic and cook for 1–2 minutes without browning. Add the zucchini and 1–2 g salt. Sauté for 8–10 minutes, stirring occasionally, until very soft and lightly golden.",
+        "Time the pasta so the sauce will be ready before the pasta is transferred to the skillet. Cook the pasta in the salted water; taste it about 2 minutes before the package time. It should be just shy of al dente. Reserve at least 300 g of the starchy cooking water.",
+        "Remove the garlic if desired. Add 90 g pasta water and the lemon zest to the zucchini. Blend until smooth, using an immersion blender or a blender suitable for hot liquids. Return the sauce to the skillet.",
+        "While the pasta is still cooking, stir 50 g warm, not boiling, pasta water into the 80 g finely grated Parmesan to form a thick smooth paste. Keep it separate until the pasta is finished.",
+        "Transfer the pasta directly into the zucchini sauce 1–2 minutes before the package time, add 60 g pasta water, and toss over medium-low heat for 1–2 minutes until al dente. Adjust with additional pasta water in 10–20 g increments as needed.",
+        "If serving a vegan portion, separate its pasta and sauce now, before adding any cheese, using clean utensils. Turn off the heat and allow bubbling to stop. Add the Parmesan paste gradually to the remaining pasta while tossing vigorously; adjust with a little warm pasta water until glossy and smooth. Reduce the amount of cheese paste proportionally when splitting the dish.",
+        "Tear the basil into the pasta, toss, taste for salt, and serve immediately. Add the optional extra Parmesan only to the dairy portions."
+      ],
+      "tips": [
+        "For a fully vegan version, omit the Parmesan and use egg-free pasta. Blend the zucchini with a little additional pasta water if needed, then finish by tossing with the pasta and a small drizzle of olive oil.",
+        "Use a Parmesan-style cheese made without animal rennet when strict vegetarian suitability is needed.",
+        "Finish cooking the pasta before incorporating the cheese paste. Do not boil the sauce after adding cheese.",
+        "600 g zucchini, 6 g garlic, 5 g zest, 15 g basil and the measured pasta-water allocations are suggested quantities for a repeatable first trial, not verified weights from the original chef."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "User-provided English recipe, described as adapted from Denis Prokopyev’s method, approved for the cookbook on 2026-12-18. Measurements and finishing sequence refined in conversation; original video not inspected, and recipe not reported as cooked."
     }
   ]
 }
