@@ -3509,6 +3509,69 @@
       ],
       "status": "complete_generated_in_conversation",
       "source_note": "English recipe supplied by the user and approved for addition on 2026-12-19, with original source video URL provided by the user: https://www.youtube.com/watch?v=jZWtQOmHMhw . Video was not independently inspected. Suggested measurement and pasta-finishing adaptations are identified in the recipe. Not yet reported as cooked."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "בשרי",
+      "main_ingredients": [
+        "פסטה",
+        "גואנצ'אלה",
+        "חלמוני ביצים",
+        "פקורינו רומנו",
+        "פלפל שחור"
+      ],
+      "techniques": [
+        "המסה איטית של שומן",
+        "טיגון עד פריכות",
+        "השוואת טמפרטורות",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "title": "Carbonara Romana – Chef Luca Corleone",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "eggs",
+        "milk",
+        "pork"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "קערה",
+        "מטרפה",
+        "פומפייה",
+        "משקל מטבח"
+      ],
+      "description": "Roman carbonara for two portions, with crisp guanciale and an emulsion of egg yolks, Pecorino Romano, rendered pork fat and starchy pasta water. No cream.",
+      "ingredients": [
+        "220 g dry mezze maniche rigate or spaghetti",
+        "4 slices guanciale, about 6 mm thick (target 100 g after trimming for the first trial; actual weight was not specified)",
+        "4 room-temperature pasteurized egg yolks",
+        "40 g freshly, finely grated Pecorino Romano (20 g per portion)",
+        "1 g freshly ground black pepper, or to taste (suggested starting quantity)",
+        "2 L water and 10 g salt for the pasta (suggested; guanciale and Pecorino are salty)",
+        "150 mL reserved pasta water, with 60 mL as the initial total for finishing and emulsifying (suggested measured adaptation)"
+      ],
+      "steps": [
+        "Remove the rind and trim the heavily peppered outer edge of the guanciale; cut into small strips or cubes. Weigh the trimmed meat, finely grate the Pecorino and prepare the yolks and pepper before cooking.",
+        "Place the guanciale in a cold skillet without added oil and heat gently on low, stirring occasionally, until most of its fat has rendered.",
+        "Bring the salted water to a boil and cook the pasta, timing it so the guanciale will be ready as the pasta approaches al dente. Whisk the 4 yolks with the Pecorino and black pepper to make a thick paste.",
+        "Once the guanciale has rendered, increase the heat briefly for about 1 minute to crisp it. Reserve roughly half of the crispy pieces for plating, leaving the remainder in the pan.",
+        "Slowly whisk approximately 25–30 mL (about 2 tablespoons) of the warm rendered fat into the yolk and cheese paste, stirring continuously. Let excessively hot fat cool briefly before adding it.",
+        "Reserve at least 150 mL of pasta cooking water. Taste the pasta about 2 minutes before the package time. When just shy of al dente, transfer it to the skillet with the remaining guanciale and around 30 mL of the reserved water. Toss over gentle heat until al dente, about 1–2 minutes; add a little extra water if needed.",
+        "Remove the skillet from the heat and wait until vigorous sizzling stops. Add the yolk-cheese-fat mixture while tossing continuously. Add another 30 mL of warm, not boiling, pasta water gradually, then more in 10 mL increments if required. Toss until the pasta is coated in a smooth, glossy sauce; do not boil or return to direct high heat.",
+        "Divide between two plates and finish with the reserved crispy guanciale. Serve immediately."
+      ],
+      "tips": [
+        "Use pasteurized yolks because the off-heat sauce is not guaranteed to reach a safe cooking temperature. FDA egg safety guidance: https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets",
+        "The key is timing: finish the pasta before adding the egg mixture, keep the skillet off the heat during emulsification, and stir continuously to avoid scrambled eggs.",
+        "Adjust salt only after tasting the combined pasta; the meat and cheese already supply substantial salt.",
+        "The 100 g trimmed guanciale target, measured pepper, water/salt amounts, measured pasta-water split, and early transfer/off-heat procedure are first-trial adaptations, not exact measurements reported by the chef. Record the actual amounts and timing when cooked."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "User-provided English timestamped summary of Chef Luca Corleone's carbonara video, approved for addition on 2026-12-19: https://www.youtube.com/watch?v=mE5umBEfu-U . Reported observations: guanciale slices 00:13 and trimming 00:20; slow rendering 00:47; yolks 00:55; Pecorino 01:02; pasta 01:18; yolk mixture 01:33; crisping and reserving guanciale 01:57; rendered fat into eggs 02:03; pasta and egg mixture 02:17; ladle of pasta water 02:27; plating 02:36. Video not independently inspected; quantities/thermal-control adaptations are identified in the recipe. Not yet reported as cooked."
     }
   ]
 }
