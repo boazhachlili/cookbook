@@ -3428,6 +3428,91 @@
     {
       "section": "פסטות",
       "cuisine": "איטלקי",
+      "diet": "דגי",
+      "main_ingredients": [
+        "ספגטי",
+        "טונה",
+        "עגבניות",
+        "גזר",
+        "סלרי",
+        "בצל",
+        "צלפים",
+        "זיתים",
+        "בזיליקום",
+        "שמן זית"
+      ],
+      "techniques": [
+        "סופריטו",
+        "טחינה למחית",
+        "בישול איטי",
+        "השריית תבלינים בשמן",
+        "טיגון עדין",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "title": "Spaghetti al Tonno con Olive e Capperi",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "fish"
+      ],
+      "equipment": [
+        "בלנדר או מעבד מזון",
+        "סיר לרוטב",
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "משקל מטבח"
+      ],
+      "description": "Spaghetti with olive-oil-packed tuna, capers, Taggiasca olives and cherry tomatoes in a silky blended soffritto tomato sauce. Serves 2. The sauce batch makes approximately 2 cups; only 200 mL is used for the pasta, leaving extra for another meal.",
+      "ingredients": [
+        "SOFFRITTO TOMATO SAUCE (batch)",
+        "80 g peeled carrot, roughly chopped",
+        "60 g celery, roughly chopped",
+        "80 g yellow or white onion, roughly chopped",
+        "45 mL extra virgin olive oil",
+        "400 g tomato passata or crushed tomatoes",
+        "½ tsp fine sea salt, or to taste",
+        "30–45 mL water, only if needed to blend",
+        "TUNA PASTA (2 portions)",
+        "200 g dry spaghetti",
+        "30 mL extra virgin olive oil, plus a little for finishing",
+        "2 garlic cloves, lightly smashed",
+        "50 g red onion, thinly sliced",
+        "½–1 small dried chili pepper, or ¼ tsp red pepper flakes",
+        "10 g fresh basil, stems separated from leaves (suggested weight)",
+        "150 g cherry tomatoes, halved",
+        "200 mL blended soffritto tomato sauce",
+        "15 g capers, rinsed if salt-packed and finely chopped (suggested weight)",
+        "50 g pitted Taggiasca olives",
+        "160 g canned tuna in olive oil, drained",
+        "8 g finely chopped fresh parsley (suggested weight)",
+        "150 mL reserved pasta water, 60 mL initially for the sauce; more as needed",
+        "Salt for the pasta water"
+      ],
+      "steps": [
+        "SOFFRITTO: Blend the carrot, celery, yellow or white onion and 45 mL olive oil until smooth and creamy. Add 30–45 mL water only if necessary to help blend.",
+        "Cook the purée gently in a saucepan over low-medium heat for 8–10 minutes, stirring frequently, until fragrant and sweet without browning.",
+        "Stir in 400 g passata and ½ tsp salt. Simmer uncovered over low heat for 15–20 minutes until thickened into a velvety orange sauce. Measure out 200 mL for this pasta; reserve the rest for another meal.",
+        "PASTA: Bring salted water to a boil. Prepare and measure all ingredients before cooking. Time the spaghetti according to the package so the tuna sauce will be ready when the pasta is nearly al dente.",
+        "Heat 30 mL olive oil with the dried chili and basil stems in a wide skillet over low heat for 2–3 minutes, until aromatic.",
+        "Add the lightly smashed garlic and thinly sliced red onion. Cook gently until softened without burning the garlic. Remove the basil stems.",
+        "Add the cherry tomatoes and cook for about 2 minutes. Stir in 200 mL soffritto tomato sauce, chopped capers, olives and 60 mL starchy pasta water. Simmer gently for 2–3 minutes.",
+        "About 2 minutes before the package cooking time, taste the spaghetti and reserve at least 150 mL pasta water in total (including the portion already used for the sauce). Transfer the pasta to the skillet while just shy of al dente; toss continuously over medium heat until al dente and glossy, adding more reserved water as needed in small measured increments. Remove the garlic cloves.",
+        "Turn off the heat. Fold in the drained tuna in chunks, keeping it flaky. Add the parsley, torn basil leaves and a final drizzle of extra virgin olive oil.",
+        "Twirl into warm bowls, spoon over the remaining sauce, olives and tuna, and garnish with basil leaves."
+      ],
+      "tips": [
+        "The sauce is a separate batch: use 200 mL for two portions, or 100 mL for a single portion of pasta. Halve the pasta ingredients for one serving; optionally make the full sauce batch and freeze the surplus.",
+        "Blend the raw soffritto before cooking; gentle cooking without browning is essential to the intended silky texture.",
+        "Do not add the tuna until the heat is off; fold gently rather than breaking it up completely.",
+        "The 15 g capers, 10 g basil, 8 g parsley, 150 mL reserved pasta water and early-transfer timing are suggested first-trial measurements or adaptations from the supplied recipe; adjust and record actual quantities when cooked."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "English recipe supplied by the user and approved for addition on 2026-12-19, with original source video URL provided by the user: https://www.youtube.com/watch?v=jZWtQOmHMhw . Video was not independently inspected. Suggested measurement and pasta-finishing adaptations are identified in the recipe. Not yet reported as cooked."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
       "diet": "בשרי",
       "main_ingredients": [
         "פסטה",
