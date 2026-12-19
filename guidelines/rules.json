@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "description": "Match canonical technique IDs, not ingredient text. Multiple rules may match.",
+  "rules": [
+    {
+      "id": "pasta-grated-cheese",
+      "guideline": "guidelines/pasta.md",
+      "match": {
+        "all": [
+          {
+            "field": "section",
+            "equals": "פסטות"
+          },
+          {
+            "field": "technique_ids",
+            "contains": "cheese_emulsion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pasta-pan-finish",
+      "guideline": "guidelines/pasta.md",
+      "match": {
+        "all": [
+          {
+            "field": "section",
+            "equals": "פסטות"
+          },
+          {
+            "field": "technique_ids",
+            "contains": "pan_finish"
+          }
+        ]
+      }
+    }
+  ]
+}

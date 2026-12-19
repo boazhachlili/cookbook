@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "techniques": [
+    {
+      "id": "cheese_emulsion",
+      "label": "אמולסיית גבינה",
+      "definition": "Grated cheese is emulsified into the sauce with liquid/fat, not merely sprinkled as garnish.",
+      "positive_cues": [
+        "Grated cheese incorporated into sauce with pasta water",
+        "Cheese paste stirred into warm sauce off heat"
+      ],
+      "negative_cues": [
+        "Parmesan only sprinkled on plated pasta",
+        "Cream sauce with cheese only as garnish"
+      ]
+    },
+    {
+      "id": "pan_finish",
+      "label": "סיום בישול במחבת",
+      "definition": "Pasta is transferred before fully cooked and finished with sauce and pasta water."
+    },
+    {
+      "id": "sauteing",
+      "label": "טיגון קל",
+      "definition": "Ingredients cooked in a modest amount of fat in a pan."
+    },
+    {
+      "id": "frying",
+      "label": "טיגון",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "oil_vinegar_pickling",
+      "label": "כבישה בשמן וחומץ",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "pickling",
+      "label": "כבישה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "fermentation",
+      "label": "התססה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "quick_pickling",
+      "label": "כבישה מהירה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "stir_frying",
+      "label": "הקפצה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "grilling",
+      "label": "צלייה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "mashing",
+      "label": "מעיכה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "caramelization",
+      "label": "קרמול",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "slow_cooking",
+      "label": "בישול ארוך",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "searing",
+      "label": "צריבה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "baking",
+      "label": "אפייה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "boiling_or_simmering",
+      "label": "בישול",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "roasting",
+      "label": "קלייה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "low_temperature_cooking",
+      "label": "בישול בטמפרטורה נמוכה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "gentle_frying",
+      "label": "טיגון עדין",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "pasta_al_dente",
+      "label": "בישול פסטה אל דנטה",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "tomato_softening",
+      "label": "ריכוך עגבניות במחבת",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "sauce_reduction",
+      "label": "צמצום רוטב",
+      "definition": "Legacy technique category, migrated from existing cookbook techniques label."
+    },
+    {
+      "id": "mixing",
+      "label": "ערבוב",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "blending",
+      "label": "טחינה בבלנדר או מעבד מזון",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "simmering",
+      "label": "בישול עדין",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "deep_frying",
+      "label": "טיגון עמוק",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "marinating",
+      "label": "השריה במרינדה",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "dressing",
+      "label": "תיבול וערבוב סלט",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "thickening",
+      "label": "הסמכת רוטב",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "kneading",
+      "label": "לישה",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "hot_oil_dressing",
+      "label": "תיבול בשמן חם",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    },
+    {
+      "id": "refrigerated_pickling",
+      "label": "כבישה קצרה בקירור",
+      "definition": "Technique inferred from explicit preparation steps in existing cookbook recipes."
+    }
+  ],
+  "classification_policy": {
+    "method": "Analyze ingredients AND preparation steps; infer technique from actions, not keywords alone.",
+    "ambiguous": "Ask or mark pending; do not silently assign.",
+    "unknown": "Propose new technique for review; do not invent IDs silently.",
+    "storage": "Use recipe.technique_ids for canonical IDs; retain legacy techniques strings for display/backward compatibility."
+  }
+}

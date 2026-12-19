@@ -34,6 +34,19 @@ Inspect the actual source, distinguish observations from estimates, and present 
 
 ---
 
+## Genre-level cooking guidelines
+
+Reusable technique rules live in [`guidelines/`](guidelines/), separately from individual recipes in `cookbook.json` and from assistant skills in `skills/`.
+
+- [Technique taxonomy](guidelines/taxonomy.json) — canonical IDs and classification definitions.
+- [Shared Recipe Classification skill](skills/recipe-classification/SKILL.md) — mandatory inference and validation for new or updated recipes.
+- [Rule matching index](guidelines/rules.json) — structured mapping from recipe fields to applicable guidelines.
+- [Pasta guidelines (Hebrew)](guidelines/pasta.md) — measured ingredients, pasta timing, finishing in the pan, and controlled cheese emulsions.
+
+**For every AI assistant:** On recipe creation, update, retrieval or live cooking, run the shared Recipe Classification workflow and evaluate `guidelines/rules.json` against `section` and canonical `technique_ids`, load every matching guideline, and apply it alongside the recipe and the Cooking Coach skill when cooking live. For new recipes, infer `technique_ids` from actual cooking steps and ingredients before matching; re-evaluate after edits. If classification is ambiguous, ask rather than silently infer. A grated-cheese garnish alone does not trigger cheese-sauce rules. Genre guidelines are defaults; adapt quantities and techniques to the specific dish, and do not silently overwrite recipes. Add other genre files to this directory as needed.
+
+---
+
 ## 1. Repository structure
 
 Current files:
@@ -107,7 +120,8 @@ Each entry in `cookbook` is a recipe object. Fields can be:
 - **`cuisine`** — Culinary origin or style, e.g. `איטלקי`, `מרוקאי`; use null when unknown. Do not infer origin from language alone.
 - **`diet`** — Dietary classification: `בשרי`, `דגי`, `צמחוני`, `טבעוני`; null if unknown.
 - **`main_ingredients`** — Array of principal ingredient names in Hebrew.
-- **`techniques`** — Array of preparation techniques in Hebrew; empty if unknown. Preserve distinctions such as natural fermentation and quick pickling here, not in section.
+- **`techniques`** — Array of preparation techniques in Hebrew; empty if unknown. Preserve legacy free-text labels.
+- **`technique_ids`** — Optional array of canonical technique IDs from `guidelines/taxonomy.json`. Required for newly created or updated recipes when supported by preparation steps; validate before saving. Existing recipes without it remain valid and are classified in memory at read time. Preserve distinctions such as natural fermentation and quick pickling here, not in section.
 
 - **`title`**  
   Unique(ish) human title of the recipe, e.g.  
@@ -259,14 +273,14 @@ When user asks:
    }
    ```
 
-3. Obtain explicit user approval for the recipe before saving. A direct instruction to save the specified recipe already counts as approval; do not ask twice.
+3. Run `skills/recipe-classification/SKILL.md` before approval/save, verify canonical technique IDs and guideline matches. Obtain explicit user approval for the recipe before saving. A direct instruction to save the specified recipe already counts as approval; do not ask twice.
 4. With authorized GitHub write access, fetch the latest file, check for duplicates, append the approved object, validate JSON and preserve existing entries, then commit directly to `main` under section 6. Otherwise provide the object for manual insertion.
 
 ### 5.4. Updating an existing recipe
 
 1. GPT identifies the recipe by `title` (and optionally `section`).
 2. GPT outputs the updated JSON object (same structure, modified fields).
-3. Obtain explicit user approval for the proposed recipe update before saving (or use the user's explicit instruction to make that update).
+3. Re-run `skills/recipe-classification/SKILL.md` on the proposed update and verify canonical technique IDs and guideline matches before approval/save. Obtain explicit user approval for the proposed recipe update before saving (or use the user's explicit instruction to make that update).
 4. With authorized GitHub write access, fetch the latest file, apply only the approved change, validate JSON, preserve unrelated entries, and commit directly to `main` under section 6; otherwise provide the object for manual replacement.
 
 ---

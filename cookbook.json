@@ -58,6 +58,9 @@
       ],
       "techniques": [
         "טיגון"
+      ],
+      "technique_ids": [
+        "frying"
       ]
     },
     {
@@ -75,7 +78,8 @@
         "בטטה",
         "חומוס"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": []
     },
     {
       "section": "מנות עיקריות",
@@ -92,7 +96,8 @@
         "בטטה",
         "קישואים"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": []
     },
     {
       "section": "מנות עיקריות",
@@ -111,7 +116,8 @@
         "קישואים",
         "ביצים"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": []
     },
     {
       "section": "כבושים",
@@ -129,6 +135,9 @@
       ],
       "techniques": [
         "כבישה בשמן וחומץ"
+      ],
+      "technique_ids": [
+        "oil_vinegar_pickling"
       ]
     },
     {
@@ -147,6 +156,10 @@
       "techniques": [
         "כבישה",
         "התססה"
+      ],
+      "technique_ids": [
+        "pickling",
+        "fermentation"
       ]
     },
     {
@@ -167,6 +180,10 @@
       "techniques": [
         "כבישה",
         "התססה"
+      ],
+      "technique_ids": [
+        "pickling",
+        "fermentation"
       ]
     },
     {
@@ -185,6 +202,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -204,6 +224,9 @@
       ],
       "techniques": [
         "הקפצה"
+      ],
+      "technique_ids": [
+        "stir_frying"
       ]
     },
     {
@@ -220,7 +243,8 @@
       "main_ingredients": [
         "בקר"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": []
     },
     {
       "section": "מנות עיקריות",
@@ -269,6 +293,9 @@
       ],
       "techniques": [
         "צלייה"
+      ],
+      "technique_ids": [
+        "grilling"
       ]
     },
     {
@@ -289,6 +316,10 @@
       "techniques": [
         "צלייה",
         "הקפצה"
+      ],
+      "technique_ids": [
+        "grilling",
+        "stir_frying"
       ]
     },
     {
@@ -307,6 +338,9 @@
       ],
       "techniques": [
         "מעיכה"
+      ],
+      "technique_ids": [
+        "mashing"
       ]
     },
     {
@@ -340,6 +374,9 @@
       ],
       "techniques": [
         "טיגון"
+      ],
+      "technique_ids": [
+        "frying"
       ]
     },
     {
@@ -374,6 +411,10 @@
       "techniques": [
         "כבישה",
         "התססה"
+      ],
+      "technique_ids": [
+        "pickling",
+        "fermentation"
       ]
     },
     {
@@ -400,7 +441,11 @@
         "כרוב",
         "גזר"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "mixing",
+        "dressing"
+      ]
     },
     {
       "section": "רטבים וממרחים",
@@ -424,7 +469,10 @@
       "main_ingredients": [
         "פלפל חריף"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "blending"
+      ]
     },
     {
       "section": "תוספות",
@@ -451,6 +499,9 @@
       ],
       "techniques": [
         "קרמול"
+      ],
+      "technique_ids": [
+        "caramelization"
       ]
     },
     {
@@ -475,7 +526,10 @@
       "main_ingredients": [
         "פלפל חריף"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "blending"
+      ]
     },
     {
       "section": "רטבים וממרחים",
@@ -513,7 +567,11 @@
       "main_ingredients": [
         "פלפל חריף"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "simmering",
+        "thickening"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -546,6 +604,9 @@
       ],
       "techniques": [
         "בישול ארוך"
+      ],
+      "technique_ids": [
+        "slow_cooking"
       ]
     },
     {
@@ -612,7 +673,11 @@
       "main_ingredients": [
         "פלפל חריף"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "blending",
+        "roasting"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -643,6 +708,9 @@
       ],
       "techniques": [
         "צריבה"
+      ],
+      "technique_ids": [
+        "searing"
       ]
     },
     {
@@ -673,7 +741,12 @@
         "בקר",
         "תירס"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "frying",
+        "simmering",
+        "baking"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -703,6 +776,9 @@
       ],
       "techniques": [
         "אפייה"
+      ],
+      "technique_ids": [
+        "baking"
       ]
     },
     {
@@ -733,6 +809,9 @@
       ],
       "techniques": [
         "צריבה"
+      ],
+      "technique_ids": [
+        "searing"
       ]
     },
     {
@@ -772,6 +851,9 @@
       ],
       "techniques": [
         "בישול"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering"
       ]
     },
     {
@@ -817,6 +899,9 @@
       ],
       "techniques": [
         "הקפצה"
+      ],
+      "technique_ids": [
+        "stir_frying"
       ]
     },
     {
@@ -864,6 +949,9 @@
       ],
       "techniques": [
         "הקפצה"
+      ],
+      "technique_ids": [
+        "stir_frying"
       ]
     },
     {
@@ -911,6 +999,9 @@
       ],
       "techniques": [
         "צלייה"
+      ],
+      "technique_ids": [
+        "grilling"
       ]
     },
     {
@@ -958,6 +1049,10 @@
       "techniques": [
         "בישול",
         "אפייה"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "baking"
       ]
     },
     {
@@ -1003,7 +1098,13 @@
       "main_ingredients": [
         "עוף"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "marinating",
+        "frying",
+        "simmering",
+        "sauce_reduction"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1057,6 +1158,9 @@
       ],
       "techniques": [
         "צלייה"
+      ],
+      "technique_ids": [
+        "grilling"
       ]
     },
     {
@@ -1138,7 +1242,14 @@
         "עוף",
         "לאפה"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "marinating",
+        "searing",
+        "deep_frying",
+        "blending",
+        "mixing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1204,6 +1315,9 @@
       ],
       "techniques": [
         "הקפצה"
+      ],
+      "technique_ids": [
+        "stir_frying"
       ]
     },
     {
@@ -1244,6 +1358,9 @@
       ],
       "techniques": [
         "קלייה"
+      ],
+      "technique_ids": [
+        "roasting"
       ]
     },
     {
@@ -1295,6 +1412,9 @@
       ],
       "techniques": [
         "צריבה"
+      ],
+      "technique_ids": [
+        "searing"
       ]
     },
     {
@@ -1340,6 +1460,9 @@
       ],
       "techniques": [
         "כבישה בשמן וחומץ"
+      ],
+      "technique_ids": [
+        "oil_vinegar_pickling"
       ]
     },
     {
@@ -1389,6 +1512,10 @@
       "techniques": [
         "בישול",
         "קרמול"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "caramelization"
       ]
     },
     {
@@ -1431,7 +1558,11 @@
       "main_ingredients": [
         "גזר"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "dressing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1509,6 +1640,9 @@
       ],
       "techniques": [
         "טיגון"
+      ],
+      "technique_ids": [
+        "frying"
       ]
     },
     {
@@ -1560,6 +1694,9 @@
       ],
       "techniques": [
         "הקפצה"
+      ],
+      "technique_ids": [
+        "stir_frying"
       ]
     },
     {
@@ -1599,6 +1736,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -1657,6 +1797,10 @@
       "techniques": [
         "אפייה",
         "בישול ארוך"
+      ],
+      "technique_ids": [
+        "baking",
+        "slow_cooking"
       ]
     },
     {
@@ -1702,7 +1846,11 @@
       "main_ingredients": [
         "עוף"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "frying",
+        "simmering"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -1748,6 +1896,10 @@
       "techniques": [
         "בישול",
         "אפייה"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "baking"
       ]
     },
     {
@@ -1795,6 +1947,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -1841,6 +1996,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -1886,6 +2044,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -1931,6 +2092,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -1978,6 +2142,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2025,6 +2192,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2069,6 +2239,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2114,6 +2287,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2162,6 +2338,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2206,6 +2385,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2253,7 +2435,11 @@
         "גזר",
         "תפוח"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "hot_oil_dressing",
+        "mixing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -2296,7 +2482,11 @@
         "בקר",
         "טלה"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "kneading",
+        "grilling"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -2342,6 +2532,9 @@
       ],
       "techniques": [
         "בישול"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering"
       ]
     },
     {
@@ -2377,7 +2570,10 @@
       "main_ingredients": [
         "בטטה"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "baking"
+      ]
     },
     {
       "section": "סלטים",
@@ -2420,7 +2616,10 @@
         "גזר",
         "כרובית"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "refrigerated_pickling"
+      ]
     },
     {
       "section": "סלטים",
@@ -2454,7 +2653,11 @@
       "main_ingredients": [
         "כרוב"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "mixing",
+        "dressing"
+      ]
     },
     {
       "section": "סלטים",
@@ -2493,7 +2696,11 @@
       "main_ingredients": [
         "ביצים"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "mixing"
+      ]
     },
     {
       "section": "סלטים",
@@ -2538,6 +2745,9 @@
       ],
       "techniques": [
         "בישול"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering"
       ]
     },
     {
@@ -2583,6 +2793,9 @@
       ],
       "techniques": [
         "אפייה"
+      ],
+      "technique_ids": [
+        "baking"
       ]
     },
     {
@@ -2694,6 +2907,9 @@
       ],
       "techniques": [
         "בישול"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering"
       ]
     },
     {
@@ -2737,7 +2953,10 @@
         "כוסברה",
         "פטרוזיליה"
       ],
-      "techniques": []
+      "techniques": [],
+      "technique_ids": [
+        "mixing"
+      ]
     },
     {
       "section": "מנות עיקריות",
@@ -2802,6 +3021,10 @@
       "techniques": [
         "בישול",
         "אפייה"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "baking"
       ]
     },
     {
@@ -2847,6 +3070,9 @@
       ],
       "techniques": [
         "בישול בטמפרטורה נמוכה"
+      ],
+      "technique_ids": [
+        "low_temperature_cooking"
       ]
     },
     {
@@ -2903,6 +3129,9 @@
       ],
       "techniques": [
         "כבישה מהירה"
+      ],
+      "technique_ids": [
+        "quick_pickling"
       ]
     },
     {
@@ -2962,6 +3191,9 @@
       ],
       "techniques": [
         "טיגון"
+      ],
+      "technique_ids": [
+        "frying"
       ]
     },
     {
@@ -3023,6 +3255,9 @@
       ],
       "techniques": [
         "בישול"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering"
       ]
     },
     {
@@ -3074,6 +3309,11 @@
       "techniques": [
         "בישול",
         "אמולסיה"
+      ],
+      "technique_ids": [
+        "boiling_or_simmering",
+        "cheese_emulsion",
+        "pan_finish"
       ]
     },
     {
@@ -3129,7 +3369,12 @@
         "המתכון מתעד את הבישול בפועל, בנפרד מהמתכון הקיים לספגטי אלה סקרפריילו."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "תיעוד בישול בשיחה מ־2026-12-08; כמויות שלא נאמרו במפורש נשארו לא מתועדות."
+      "source_note": "תיעוד בישול בשיחה מ־2026-12-08; כמויות שלא נאמרו במפורש נשארו לא מתועדות.",
+      "technique_ids": [
+        "boiling_or_simmering",
+        "gentle_frying",
+        "cheese_emulsion"
+      ]
     },
     {
       "section": "פסטות",
@@ -3190,7 +3435,14 @@
         "הגבינה נוספה במעט מעל הצלחת לאחר טעימה."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "בושל בשיחה קולית ב־2026-12-10; הגרסה המקורית עם סרדינים בשמן זית, לא הגרסה המותאמת לחבר עם סרדינים ברוטב עגבניות."
+      "source_note": "בושל בשיחה קולית ב־2026-12-10; הגרסה המקורית עם סרדינים בשמן זית, לא הגרסה המותאמת לחבר עם סרדינים ברוטב עגבניות.",
+      "technique_ids": [
+        "pasta_al_dente",
+        "tomato_softening",
+        "sauce_reduction",
+        "stir_frying",
+        "pan_finish"
+      ]
     },
     {
       "section": "פסטות",
