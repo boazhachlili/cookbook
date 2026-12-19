@@ -273,13 +273,15 @@ When user asks:
    }
    ```
 
-3. Run `skills/recipe-classification/SKILL.md` before approval/save, verify canonical technique IDs and guideline matches. With authorized GitHub write access, fetch the latest file, check for duplicates, append the object, validate JSON and preserve existing entries, then commit directly to `main`. Otherwise provide the object for manual insertion.
+3. Run `skills/recipe-classification/SKILL.md` before approval/save, verify canonical technique IDs and guideline matches. Obtain explicit user approval for the recipe before saving. A direct instruction to save the specified recipe already counts as approval; do not ask twice.
+4. With authorized GitHub write access, fetch the latest file, check for duplicates, append the approved object, validate JSON and preserve existing entries, then commit directly to `main` under section 6. Otherwise provide the object for manual insertion.
 
 ### 5.4. Updating an existing recipe
 
 1. GPT identifies the recipe by `title` (and optionally `section`).
 2. GPT outputs the updated JSON object (same structure, modified fields).
-3. With authorized GitHub write access, validate and commit the targeted update directly to `main`; otherwise provide the object for manual replacement.
+3. Re-run `skills/recipe-classification/SKILL.md` on the proposed update and verify canonical technique IDs and guideline matches before approval/save. Obtain explicit user approval for the proposed recipe update before saving (or use the user's explicit instruction to make that update).
+4. With authorized GitHub write access, fetch the latest file, apply only the approved change, validate JSON, preserve unrelated entries, and commit directly to `main` under section 6; otherwise provide the object for manual replacement.
 
 ---
 
@@ -288,11 +290,18 @@ When user asks:
 ### Single file, stable URL
 `cookbook.json` is served via `raw.githubusercontent.com`, so its URL is stable. Only the content changes over time.
 
-### Update pattern
-When recipes are frequently updated:
+### Commit and pull request policy (mandatory)
 
-1. Edit `cookbook.json` on GitHub (in browser).
-2. Commit changes with a short message, e.g. `add salmon pan-fry recipe`.
+| Change type | Default workflow |
+| --- | --- |
+| Add or update individual recipes using the existing schema and taxonomy | Commit directly to `main` after explicit user approval and JSON validation. |
+| Change schema, taxonomy definitions, repository rules, skills, workflows, or supporting code | Open a pull request against `main` for review; do not merge without approval. |
+
+- A recipe approved in the conversation does not require a second approval in GitHub. Do not open a PR for routine recipe changes unless the user specifically asks for one.
+- Applying existing taxonomy values to an individual recipe is a routine recipe change, not a taxonomy definition change. Bulk migrations or mixed structural and recipe changes require a PR.
+- Before a direct commit, fetch the latest `cookbook.json` and its current revision, check for duplicates, apply only approved changes, validate JSON and preserve unrelated records. If a concurrent edit occurs, refetch and reapply without overwriting someone else's changes.
+- After writing, verify the result and report the commit link (or PR link for structural changes). If direct writes are unavailable or blocked, explain the limitation; do not silently switch to a PR workflow.
+- An explicit user request for a different workflow takes precedence over these defaults.
 
 ### Backups / exports
 If needed, the data can be exported back to CSV/Sheets or other formats using scripts, but **this repo is the canonical JSON definition**.
@@ -325,4 +334,4 @@ GPTs should:
 1. Load `cookbook.json`.
 2. Respect `user_prefs` and the conventions above.
 3. Use the `cookbook` array as the only recipe source.
-4. Generate new/updated recipe objects matching this schema and commit directly to `main` when authorized.
+4. Obtain user approval, validate and commit routine recipe additions/updates directly to `main`; use a pull request for structural changes as defined in section 6.

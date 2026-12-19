@@ -3443,6 +3443,324 @@
         "stir_frying",
         "pan_finish"
       ]
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "טבעוני",
+      "language": "he",
+      "contains": [
+        "wheat"
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "הצעה שגובשה בשיחה מ־2026-12-17; הכמויות וזמני העבודה הם המלצה לניסיון ראשון, לא תיעוד של בישול בפועל.",
+      "title": "ספגטי טבעוני עם עגבניות שרי, שום ובזיליקום",
+      "main_ingredients": [
+        "ספגטי",
+        "עגבניות שרי",
+        "שום",
+        "שמן זית",
+        "בזיליקום"
+      ],
+      "techniques": [
+        "טיגון עדין",
+        "צמצום רוטב",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "משקל מטבח"
+      ],
+      "description": "מנה אחת של ספגטי ברוטב שרי טרי, שמן זית ועמילן הפסטה, ללא גבינה או שמנת; אפשרות לפיצול לגרסה חלבית.",
+      "ingredients": [
+        "90 גרם ספגטי יבש ללא ביצים",
+        "220 גרם עגבניות שרי חצויות",
+        "20 גרם שמן זית כתית מעולה",
+        "6 גרם שום פרוס דק",
+        "1 גרם צ׳ילי טרי (אופציונלי)",
+        "5 גרם עלי בזיליקום טריים",
+        "1 ליטר מים ו־8 גרם מלח לבישול",
+        "50 גרם מי פסטה לרוטב ועוד לפי הצורך"
+      ],
+      "steps": [
+        "שוקלים ומכינים את כל המצרכים מראש. אם מתוכננת גרסה חלבית, מגררים גם את הגבינה מראש ושומרים בנפרד. מעמידים את מי הפסטה לרתיחה מראש.",
+        "מחממים שמן זית במחבת על אש בינונית־נמוכה. מוסיפים שום וצ׳ילי ומערבבים 30–45 שניות, בלי להשחים.",
+        "מוסיפים את השרי ומבשלים 6–8 דקות על אש בינונית, עד ריכוך ושחרור נוזלים. מועכים חלק מהעגבניות בכף.",
+        "במקביל להכנת הרוטב, מתזמנים את בישול הפסטה כך שהרוטב יהיה מוכן לפני ההעברה למחבת. מבשלים את הפסטה בליטר מים עם 8 גרם מלח. כשנותרו כשתי דקות לזמן הרשום על האריזה, טועמים: הפסטה צריכה להיות כמעט אל דנטה. שומרים לפחות 150 גרם ממי הבישול לפני ההעברה למחבת.",
+        "מעבירים את הפסטה ישירות למחבת עם 50 גרם מי בישול. מערבבים ומקפיצים על אש בינונית כ־1–2 דקות עד שהפסטה אל דנטה והרוטב מבריק ועוטף אותה; מוסיפים מי פסטה במנות של 10 גרם לפי הצורך.",
+        "מכבים את האש, מוסיפים בזיליקום קרוע ביד, טועמים ומגישים."
+      ],
+      "tips": [
+        "הכמויות למנה אחת; להכנת שתי גרסאות מכפילים את כמויות הבסיס, מסיימים את הבישול יחד ומפרידים למנות לפני תוספת הגבינה. אם המחבת קטנה, מסיימים בשתי נגלות.",
+        "לגרסה חלבית בלבד: לכל מנה שוקלים ומגררים מראש 15 גרם גבינה קשה בסגנון פרמזן (לגרסה צמחונית מחמירה, גבינה עם אנזים הקרשה שאינו מן החי). מערבבים את הגבינה עם 15 גרם מי פסטה חמימים, לא רותחים, למשחה. לאחר סיום הבישול והפרדת המנה הטבעונית, מכבים את האש, ממתינים שהבעבוע ייפסק, מוסיפים את המשחה למנה החלבית תוך ערבוב ומדללים בעוד 5–10 גרם מי פסטה לפי הצורך. הגרסה החלבית מכילה חלב ואינה טבעונית; משתמשים בכלים נפרדים בעת הצורך.",
+        "גרסה טבעונית נפרדת מהמתכונים הקיימים עם גבינה; אין צורך להוסיף גבינה לקבלת ציפוי מבריק."
+      ]
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "טבעוני",
+      "language": "he",
+      "contains": [
+        "wheat"
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "הצעה שגובשה בשיחה מ־2026-12-17; הכמויות וזמני העבודה הם המלצה לניסיון ראשון, לא תיעוד של בישול בפועל.",
+      "title": "לינגוויני טבעוני עם פטריות, שום ופטרוזיליה",
+      "main_ingredients": [
+        "לינגוויני",
+        "פטריות",
+        "שום",
+        "שמן זית",
+        "פטרוזיליה"
+      ],
+      "techniques": [
+        "צריבת פטריות",
+        "טיגון עדין",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "משקל מטבח"
+      ],
+      "description": "מנה אחת של לינגוויני עם פטריות צרובות, שום ופטרוזיליה, ברוטב שמן זית ומי פסטה ללא שמנת.",
+      "ingredients": [
+        "90 גרם לינגוויני יבש ללא ביצים",
+        "180 גרם פטריות שמפיניון או פורטובלו פרוסות",
+        "22 גרם שמן זית כתית מעולה",
+        "6 גרם שום פרוס דק",
+        "6 גרם פטרוזיליה קצוצה",
+        "0.5 גרם פלפל שחור",
+        "1 גרם מלח לפטריות (או לפי הטעם)",
+        "1 ליטר מים ו־8 גרם מלח לבישול",
+        "60 גרם מי פסטה לרוטב ועוד לפי הצורך"
+      ],
+      "steps": [
+        "מכינים ושוקלים את כל המצרכים מראש. אם מתוכננת גרסה חלבית, מגררים גם את הגבינה מראש ושומרים בנפרד. מעמידים את מי הפסטה לרתיחה מראש.",
+        "מחממים מחבת רחבה על אש בינונית־גבוהה עם 15 גרם שמן זית. מוסיפים פטריות בשכבה אחת וצורבים 6–8 דקות, עד שהנוזלים מתאדים והפטריות מזהיבות. עובדים בנגלות אם צריך.",
+        "מנמיכים לאש בינונית־נמוכה, מוסיפים 7 גרם שמן זית ואת השום, מערבבים 30–45 שניות ומוסיפים מעט מלח ופלפל.",
+        "במקביל להכנת הרוטב, מתזמנים את בישול הפסטה כך שהרוטב יהיה מוכן לפני ההעברה למחבת. מבשלים את הפסטה בליטר מים עם 8 גרם מלח. כשנותרו כשתי דקות לזמן הרשום על האריזה, טועמים: הפסטה צריכה להיות כמעט אל דנטה. שומרים לפחות 150 גרם ממי הבישול לפני ההעברה למחבת.",
+        "מעבירים את הלינגוויני למחבת עם 60 גרם מי פסטה ומערבבים על אש בינונית 1–2 דקות עד אל דנטה ויצירת רוטב מצפה. אם צריך, מוסיפים מי פסטה במנות של 10 גרם.",
+        "מכבים את האש, מוסיפים פטרוזיליה, טועמים ומגישים."
+      ],
+      "tips": [
+        "הכמויות למנה אחת; להכנת שתי גרסאות מכפילים את כמויות הבסיס, מסיימים את הבישול יחד ומפרידים למנות לפני תוספת הגבינה. אם המחבת קטנה, מסיימים בשתי נגלות.",
+        "לגרסה חלבית בלבד: לכל מנה שוקלים ומגררים מראש 15 גרם גבינה קשה בסגנון פרמזן (לגרסה צמחונית מחמירה, גבינה עם אנזים הקרשה שאינו מן החי). מערבבים את הגבינה עם 15 גרם מי פסטה חמימים, לא רותחים, למשחה. לאחר סיום הבישול והפרדת המנה הטבעונית, מכבים את האש, ממתינים שהבעבוע ייפסק, מוסיפים את המשחה למנה החלבית תוך ערבוב ומדללים בעוד 5–10 גרם מי פסטה לפי הצורך. הגרסה החלבית מכילה חלב ואינה טבעונית; משתמשים בכלים נפרדים בעת הצורך.",
+        "לא לצופף את הפטריות במחבת כדי שייצרבו ולא יתבשלו בנוזלים."
+      ]
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "טבעוני",
+      "language": "he",
+      "contains": [
+        "wheat"
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "הצעה שגובשה בשיחה מ־2026-12-17; הכמויות וזמני העבודה הם המלצה לניסיון ראשון, לא תיעוד של בישול בפועל.",
+      "title": "ספגטי טבעוני אגליו אוליו עם צ׳ילי ופירורי לחם קלויים",
+      "main_ingredients": [
+        "ספגטי",
+        "שום",
+        "שמן זית",
+        "צ׳ילי",
+        "פירורי לחם"
+      ],
+      "techniques": [
+        "קליית פירורי לחם",
+        "טיגון עדין",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "משקל מטבח"
+      ],
+      "description": "מנה אחת בהשראה איטלקית של ספגטי אגליו אוליו פפרונצ׳ינו עם פירורי לחם פריכים במקום גבינה.",
+      "ingredients": [
+        "90 גרם ספגטי יבש ללא ביצים",
+        "25 גרם שמן זית כתית מעולה (5 גרם לפירורים ו־20 גרם לרוטב)",
+        "8 גרם שום פרוס דק",
+        "0.5 גרם פתיתי צ׳ילי יבש (או לפי הטעם)",
+        "20 גרם פירורי לחם יבשים ללא רכיבים מן החי",
+        "5 גרם פטרוזיליה קצוצה (אופציונלי)",
+        "1 ליטר מים ו־8 גרם מלח לבישול",
+        "60 גרם מי פסטה לרוטב ועוד לפי הצורך"
+      ],
+      "steps": [
+        "מכינים ושוקלים את כל המצרכים מראש. אם מתוכננת גרסה חלבית, מגררים גם את הגבינה מראש ושומרים בנפרד. מעמידים את מי הפסטה לרתיחה מראש.",
+        "קולים במחבת את פירורי הלחם עם 5 גרם שמן זית על אש בינונית תוך ערבוב 2–4 דקות, עד להזהבה. מעבירים לכלי יבש.",
+        "מחממים באותה מחבת 20 גרם שמן זית על אש נמוכה־בינונית. מוסיפים שום וצ׳ילי ומערבבים 30–60 שניות, עד שהשום ארומטי אך אינו משחים.",
+        "במקביל להכנת הרוטב, מתזמנים את בישול הפסטה כך שהרוטב יהיה מוכן לפני ההעברה למחבת. מבשלים את הפסטה בליטר מים עם 8 גרם מלח. כשנותרו כשתי דקות לזמן הרשום על האריזה, טועמים: הפסטה צריכה להיות כמעט אל דנטה. שומרים לפחות 150 גרם ממי הבישול לפני ההעברה למחבת.",
+        "מוסיפים למחבת 60 גרם מי פסטה בזהירות, מעבירים את הספגטי ומערבבים היטב 1–2 דקות על אש בינונית עד אל דנטה ואמולסיה מבריקה. מוסיפים עוד מים במנות של 10 גרם רק במידת הצורך.",
+        "מכבים את האש ומוסיפים פטרוזיליה אם רוצים. מחלקים לצלחות ומפזרים את פירורי הלחם ממש לפני ההגשה."
+      ],
+      "tips": [
+        "הכמויות למנה אחת; להכנת שתי גרסאות מכפילים את כמויות הבסיס, מסיימים את הבישול יחד ומפרידים למנות לפני תוספת הגבינה. אם המחבת קטנה, מסיימים בשתי נגלות.",
+        "לגרסה חלבית בלבד: לכל מנה שוקלים ומגררים מראש 15 גרם גבינה קשה בסגנון פרמזן (לגרסה צמחונית מחמירה, גבינה עם אנזים הקרשה שאינו מן החי). מערבבים את הגבינה עם 15 גרם מי פסטה חמימים, לא רותחים, למשחה. לאחר סיום הבישול והפרדת המנה הטבעונית, מכבים את האש, ממתינים שהבעבוע ייפסק, מוסיפים את המשחה למנה החלבית תוך ערבוב ומדללים בעוד 5–10 גרם מי פסטה לפי הצורך. הגרסה החלבית מכילה חלב ואינה טבעונית; משתמשים בכלים נפרדים בעת הצורך.",
+        "את פירורי הלחם מוסיפים רק בצלחת כדי לשמור על הפריכות; בגרסה החלבית אפשר להפחית את כמותם."
+      ]
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "צמחוני",
+      "main_ingredients": [
+        "פסטה",
+        "קישואים",
+        "לימון",
+        "פרמזן",
+        "בזיליקום"
+      ],
+      "techniques": [
+        "השריית תבלינים בשמן",
+        "טיגון עדין",
+        "אידוי במחבת מכוסה",
+        "טחינה למחית",
+        "אמולסיה בבלנדר",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "title": "Creamy Zucchini and Lemon Pasta (Pasta alla crema di zucchine e limone)",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "milk"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה עם מכסה",
+        "בלנדר המתאים לנוזלים חמים או בלנדר מוט",
+        "פומפייה",
+        "משקל מטבח",
+        "קערה קטנה"
+      ],
+      "description": "Silky Italian-style pasta with a double-emulsified zucchini, lemon zest, basil and Parmesan sauce, without cream. Serves 3–4. Prep: 10 minutes; cook: around 20–25 minutes. Vegan variation included.",
+      "ingredients": [
+        "360 g dry spaghetti or linguine (egg-free for the vegan variation)",
+        "600 g zucchini, sliced into 3 mm rounds",
+        "55 g extra-virgin olive oil (40 g for sautéing, 15 g for slowly drizzling into the zucchini while blending)",
+        "6 g garlic (about 1 large clove), lightly crushed",
+        "0.5 g whole black peppercorns (about 5–8 peppercorns, adjusted to taste)",
+        "5 g finely grated lemon zest (about 1 large lemon; no white pith)",
+        "80 g finely grated Parmesan, plus 10 g optional for serving",
+        "15 g fresh basil leaves",
+        "3 L water and 24 g salt for cooking the pasta",
+        "300 g reserved starchy pasta water: 90 g for blending, 50 g for the cheese paste, 60 g initially for finishing in the pan, and the remainder for adjustments",
+        "1–2 g salt for the zucchini, adjusted to taste"
+      ],
+      "steps": [
+        "Bring 3 L of water to a boil, add 24 g salt, and prepare all ingredients: weigh and grate the Parmesan, zest the lemon, slice the zucchini, and divide the olive oil into 40 g and 15 g portions.",
+        "Heat 40 g olive oil in a wide skillet over medium-low heat. Add the lightly crushed garlic clove and whole black peppercorns. Infuse the oil for 1–2 minutes without browning the garlic.",
+        "Add the zucchini and 1–2 g salt. Sauté gently, stirring occasionally, until the rounds start to soften and become lightly golden at the edges, about 5–7 minutes.",
+        "Start cooking the pasta in parallel, timing it so the zucchini cream will be ready when the pasta is 1–2 minutes short of the package cooking time. Scoop out 90 g of starchy pasta water once available and add it to the zucchini together with the lemon zest. Cover and cook gently for another 3–5 minutes, until the zucchini is very tender. Reserve at least 210 g more pasta water before transferring the pasta.",
+        "Remove the garlic clove and add about 3 g fresh basil (a couple of leaves). Transfer the zucchini mixture to a blender rated for hot liquids, venting it safely as directed by its manufacturer, or use an immersion blender. Blend until smooth; gradually drizzle in the remaining 15 g extra-virgin olive oil while blending to create a glossy green emulsion. Return the cream to the skillet.",
+        "While the pasta is cooking, mix the 80 g finely grated Parmesan with 50 g warm, not boiling, pasta water in a small bowl to form a smooth thick paste. Keep it separate until finishing.",
+        "Taste the pasta about 2 minutes before the package cooking time. When just shy of al dente, transfer it directly into the zucchini cream. Add 60 g pasta water and toss vigorously for 1–2 minutes over medium-low heat until al dente and glossy. Adjust with additional reserved pasta water in 10–20 g increments and taste for salt.",
+        "If serving a vegan portion, separate it now, before adding any cheese, with clean utensils. Turn off the heat and wait for bubbling to stop. Incorporate the Parmesan paste gradually into the dairy portion while tossing vigorously. Scale the cheese paste proportionally if splitting the dish. Adjust with a little warm pasta water if necessary.",
+        "Tear the remaining basil over the pasta, toss gently and serve immediately. Add the optional extra Parmesan only to the dairy portions."
+      ],
+      "tips": [
+        "For a fully vegan version, omit the Parmesan and use egg-free pasta. Blend the zucchini with a little additional pasta water if needed, then finish by tossing with the pasta and a small drizzle of olive oil.",
+        "Use a Parmesan-style cheese made without animal rennet when strict vegetarian suitability is needed.",
+        "Finish cooking the pasta before incorporating the cheese paste. Do not boil the sauce after adding cheese.",
+        "The double emulsion is the key: first blend the softened zucchini with a slow stream of olive oil; then emulsify the sauce with starchy pasta water in the pan and finally incorporate the Parmesan paste off the heat.",
+        "For a mild sauce, remove the garlic before blending; if the peppercorn flavor is too strong, remove the peppercorns as well.",
+        "The exact weights, oil split (40 + 15 g), 0.5 g peppercorns, basil allocation, and steaming time are suggested first-trial measurements, not verified quantities from the chef."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "User-provided English recipe adapted from Denis Prokopyev, approved on 2026-12-18. Updated with the user's timestamped notes from the full video, ‘This Is the Pasta I Make When I Don’t Want to Think’: https://www.youtube.com/watch?v=L4or2ewdL90 . User-reported details: infused garlic/peppercorn oil 00:15–00:20; pasta water 02:30; lemon zest 03:16; covered steaming 03:59; garlic removal 04:48; basil in blender 04:58; olive-oil drizzle while blending 05:48; sauce and pasta in pan 05:56–06:14; pasta water 06:28; salt 07:44; Parmesan paste off heat 08:26; basil finish 09:01. Video not independently inspected; exact quantities and timing recommendations are adaptations, and recipe has not been reported as cooked."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "דגי",
+      "main_ingredients": [
+        "ספגטי",
+        "טונה",
+        "עגבניות",
+        "גזר",
+        "סלרי",
+        "בצל",
+        "צלפים",
+        "זיתים",
+        "בזיליקום",
+        "שמן זית"
+      ],
+      "techniques": [
+        "סופריטו",
+        "טחינה למחית",
+        "בישול איטי",
+        "השריית תבלינים בשמן",
+        "טיגון עדין",
+        "סיום בישול במחבת",
+        "אמולסיה"
+      ],
+      "title": "Spaghetti al Tonno con Olive e Capperi",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "fish"
+      ],
+      "equipment": [
+        "בלנדר או מעבד מזון",
+        "סיר לרוטב",
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "משקל מטבח"
+      ],
+      "description": "Spaghetti with olive-oil-packed tuna, capers, Taggiasca olives and cherry tomatoes in a silky blended soffritto tomato sauce. Serves 2. The sauce batch makes approximately 2 cups; only 200 mL is used for the pasta, leaving extra for another meal.",
+      "ingredients": [
+        "SOFFRITTO TOMATO SAUCE (batch)",
+        "80 g peeled carrot, roughly chopped",
+        "60 g celery, roughly chopped",
+        "80 g yellow or white onion, roughly chopped",
+        "45 mL extra virgin olive oil",
+        "400 g tomato passata or crushed tomatoes",
+        "½ tsp fine sea salt, or to taste",
+        "30–45 mL water, only if needed to blend",
+        "TUNA PASTA (2 portions)",
+        "200 g dry spaghetti",
+        "30 mL extra virgin olive oil, plus a little for finishing",
+        "2 garlic cloves, lightly smashed",
+        "50 g red onion, thinly sliced",
+        "½–1 small dried chili pepper, or ¼ tsp red pepper flakes",
+        "10 g fresh basil, stems separated from leaves (suggested weight)",
+        "150 g cherry tomatoes, halved",
+        "200 mL blended soffritto tomato sauce",
+        "15 g capers, rinsed if salt-packed and finely chopped (suggested weight)",
+        "50 g pitted Taggiasca olives",
+        "160 g canned tuna in olive oil, drained",
+        "8 g finely chopped fresh parsley (suggested weight)",
+        "150 mL reserved pasta water, 60 mL initially for the sauce; more as needed",
+        "Salt for the pasta water"
+      ],
+      "steps": [
+        "SOFFRITTO: Blend the carrot, celery, yellow or white onion and 45 mL olive oil until smooth and creamy. Add 30–45 mL water only if necessary to help blend.",
+        "Cook the purée gently in a saucepan over low-medium heat for 8–10 minutes, stirring frequently, until fragrant and sweet without browning.",
+        "Stir in 400 g passata and ½ tsp salt. Simmer uncovered over low heat for 15–20 minutes until thickened into a velvety orange sauce. Measure out 200 mL for this pasta; reserve the rest for another meal.",
+        "PASTA: Bring salted water to a boil. Prepare and measure all ingredients before cooking. Time the spaghetti according to the package so the tuna sauce will be ready when the pasta is nearly al dente.",
+        "Heat 30 mL olive oil with the dried chili and basil stems in a wide skillet over low heat for 2–3 minutes, until aromatic.",
+        "Add the lightly smashed garlic and thinly sliced red onion. Cook gently until softened without burning the garlic. Remove the basil stems.",
+        "Add the cherry tomatoes and cook for about 2 minutes. Stir in 200 mL soffritto tomato sauce, chopped capers, olives and 60 mL starchy pasta water. Simmer gently for 2–3 minutes.",
+        "About 2 minutes before the package cooking time, taste the spaghetti and reserve at least 150 mL pasta water in total (including the portion already used for the sauce). Transfer the pasta to the skillet while just shy of al dente; toss continuously over medium heat until al dente and glossy, adding more reserved water as needed in small measured increments. Remove the garlic cloves.",
+        "Turn off the heat. Fold in the drained tuna in chunks, keeping it flaky. Add the parsley, torn basil leaves and a final drizzle of extra virgin olive oil.",
+        "Twirl into warm bowls, spoon over the remaining sauce, olives and tuna, and garnish with basil leaves."
+      ],
+      "tips": [
+        "The sauce is a separate batch: use 200 mL for two portions, or 100 mL for a single portion of pasta. Halve the pasta ingredients for one serving; optionally make the full sauce batch and freeze the surplus.",
+        "Blend the raw soffritto before cooking; gentle cooking without browning is essential to the intended silky texture.",
+        "Do not add the tuna until the heat is off; fold gently rather than breaking it up completely.",
+        "The 15 g capers, 10 g basil, 8 g parsley, 150 mL reserved pasta water and early-transfer timing are suggested first-trial measurements or adaptations from the supplied recipe; adjust and record actual quantities when cooked."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "English recipe supplied by the user and approved for addition on 2026-12-19, with original source video URL provided by the user: https://www.youtube.com/watch?v=jZWtQOmHMhw . Video was not independently inspected. Suggested measurement and pasta-finishing adaptations are identified in the recipe. Not yet reported as cooked."
     }
   ]
 }
