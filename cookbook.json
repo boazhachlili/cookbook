@@ -3876,7 +3876,7 @@
         "פומפייה",
         "משקל מטבח"
       ],
-      "description": "Sicilian-style spaghetti with green broccoli, anchovy paste, Pecorino Romano, toasted pine nuts and golden breadcrumbs. Serves 2. Gemini's separate source summary identifies Chef Passaretti and describes this as an adaptation of the Palermo cauliflower dish; source metadata and published quantities are reported, not independently verified.",
+      "description": "Sicilian-style spaghetti with green broccoli, anchovy paste, Pecorino Romano, toasted pine nuts and golden breadcrumbs. Serves 2. Gemini's separate source summary identifies Chef Passaretti and describes this as an adaptation of the Palermo cauliflower dish; the creator, culinary context and published quantities were independently confirmed in the expanded YouTube description.",
       "ingredients": [
         "200 g dry thin spaghetti",
         "400 g green broccoli florets",
@@ -3905,12 +3905,12 @@
         "The video cooks pasta and broccoli together; check broccoli tenderness and pasta doneness separately rather than matching the video's elapsed timestamps. Adjust floret size or give broccoli a short head start if necessary.",
         "The topping should be deeply golden, not burnt; remove it from the pan immediately when ready.",
         "Keep some pangrattato separate until serving for crunch.",
-        "Source quantities reported by the separately supplied Gemini summary: 200 g pasta, 400 g broccoli, ½ onion, 2 tsp anchovy paste, 20 g pine nuts, 30 g breadcrumbs, 40 mL olive oil plus toasting oil, Pecorino to taste. The summary lists parsley and chili as optional video-observed aromatics. Published quantities could not be independently verified from YouTube.",
+        "Source quantities reported by the separately supplied Gemini summary: 200 g pasta, 400 g broccoli, ½ onion, 2 tsp anchovy paste, 20 g pine nuts, 30 g breadcrumbs, 40 mL olive oil plus toasting oil, Pecorino to taste. The summary lists parsley and chili as optional video-observed aromatics. The published quantities were independently verified in the expanded YouTube description on 2026-12-23.",
         "Cookbook first-trial adaptations: measured cheese, topping oil, water/salt, pasta-water additions, onion and anchovy weight estimates, and package-relative timing. Record actual amounts after cooking.",
         "For a vegetarian adaptation omit anchovy paste, use capers and a vegetarian-rennet hard cheese. For a cauliflower adaptation substitute cauliflower for broccoli. These substitutions were suggested by the separate Gemini summary and have not been tested."
       ],
       "status": "complete_generated_in_conversation",
-      "source_note": "Video: https://www.youtube.com/watch?v=TlBMpwc56Ac . Cooking Video PKCE Gemini analysis on 2026-12-23 provided timestamped visual observations. User-supplied independent Gemini summary pasta_con_broccoli_arriminati_agentic_recipe.md identifies Chef Passaretti, Palermo/Sicily context and quantities reportedly from the video description; these details were not independently confirmed when YouTube was inaccessible to web retrieval. Updated at user request, preserving timestamp evidence and marking cookbook adaptations. Not yet reported as cooked."
+      "source_note": "Video: https://www.youtube.com/watch?v=TlBMpwc56Ac . Cooking Video PKCE Gemini analysis on 2026-12-23 provided timestamped visual observations. User-supplied independent Gemini summary pasta_con_broccoli_arriminati_agentic_recipe.md identifies Chef Passaretti, Palermo/Sicily context and quantities reportedly from the video description; these details were independently verified in the expanded original YouTube description using the browser on 2026-12-23, after the initial web retrieval failed. Updated at user request, preserving timestamp evidence and marking cookbook adaptations. Not yet reported as cooked."
     }
   ]
 }
