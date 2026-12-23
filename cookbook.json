@@ -3911,6 +3911,82 @@
       ],
       "status": "complete_generated_in_conversation",
       "source_note": "Video: https://www.youtube.com/watch?v=TlBMpwc56Ac . Cooking Video PKCE Gemini analysis on 2026-12-23 provided timestamped visual observations. User-supplied independent Gemini summary pasta_con_broccoli_arriminati_agentic_recipe.md identifies Chef Passaretti, Palermo/Sicily context and quantities reportedly from the video description; these details were independently verified in the expanded original YouTube description using the browser on 2026-12-23, after the initial web retrieval failed. Updated at user request, preserving timestamp evidence and marking cookbook adaptations. Not yet reported as cooked."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "דגי",
+      "main_ingredients": [
+        "ספגטי",
+        "עגבניות שרי משומרות",
+        "אנשובי",
+        "זיתי גאיטה",
+        "צלפים",
+        "שום",
+        "צ'ילי",
+        "פטרוזיליה",
+        "שמן זית"
+      ],
+      "techniques": [
+        "טיגון קל",
+        "בישול עדין",
+        "ריכוך עגבניות במחבת",
+        "בישול פסטה אל דנטה",
+        "סיום בישול במחבת"
+      ],
+      "technique_ids": [
+        "sauteing",
+        "simmering",
+        "tomato_softening",
+        "pasta_al_dente",
+        "pan_finish"
+      ],
+      "title": "Spaghetti alla Puttanesca – Francesco Mattana",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "fish"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "מלקחיים",
+        "כף",
+        "משקל מטבח",
+        "כוס מדידה"
+      ],
+      "description": "Spaghetti or tonnarelli with whole canned cherry tomatoes, anchovies, Gaeta olives, salted capers, garlic, fresh chili and parsley. Serves 2. Francesco describes it as a roughly 15-minute dish; actual timing depends on preparation and the pasta's package instructions.",
+      "ingredients": [
+        "200 g dry spaghetti or tonnarelli",
+        "400 g canned whole cherry tomatoes, including their juices",
+        "70 g Gaeta olives (source weight; remove the stones before cooking; Kalamata is an optional substitute)",
+        "5 anchovy fillets",
+        "4 tsp salt-packed capers (approximately 15 g before rinsing, suggested first-trial conversion; rinse and drain)",
+        "1 garlic clove, finely sliced or chopped",
+        "1 small fresh red chili, finely sliced or chopped",
+        "25 g fresh flat-leaf parsley, chopped",
+        "30 mL extra virgin olive oil (suggested first-trial measurement; source specifies a generous drizzle)",
+        "2 L water and 10 g salt for boiling (suggested starting quantities; adjust for the salty sauce ingredients)",
+        "Reserve 250 mL pasta cooking water; use about 30–60 mL initially as needed, then add 15–30 mL at a time (measured cookbook adaptation)."
+      ],
+      "steps": [
+        "Prepare and weigh all ingredients before cooking. Pit the olives, rinse and drain the capers, slice or mince the garlic and chili, and chop the parsley. Reserve a little parsley for plating. Read the pasta package cooking time and bring the water to a boil.",
+        "Warm 30 mL olive oil in a wide skillet over medium-high heat. Add the capers, olives, anchovies, garlic and chili; stir for about 2 minutes until aromatic, with the anchovies breaking down into the oil. Reduce the heat if the garlic begins to brown.",
+        "Add the canned cherry tomatoes and their juice, lower the heat to medium-low, and simmer for 10–12 minutes. Stir occasionally; soften the tomatoes without crushing them all, retaining some texture.",
+        "Coordinate the pasta with the sauce: begin boiling the spaghetti early enough that it reaches just under al dente when the sauce is ready (use the package timing, not a fixed video timestamp). Start the timer when the pasta goes into the boiling salted water. Taste about 2 minutes before the stated cooking time.",
+        "When the pasta is still slightly firm, approximately 1–2 minutes before its package time, reserve 250 mL starchy cooking water and transfer the pasta directly to the skillet. Add 30–60 mL of that water if needed; toss and finish cooking over medium heat, adding 15–30 mL at a time if the sauce dries out. Taste until al dente and the sauce clings to the strands; do not dilute a sauce that is already loose.",
+        "Remove the skillet from the heat. Fold in most of the parsley, taste before adding any extra salt, and divide between two plates. Spoon the tomatoes, olives and capers over the pasta, finish with the remaining parsley, and serve."
+      ],
+      "tips": [
+        "The anchovies season the base rather than functioning as a separate fish topping. The olives and capers also contribute salt; adjust only after tasting.",
+        "Whole canned cherry tomatoes are the defining tomato texture of this version. The source specifies Gaeta olives; use pitted Kalamata as a practical substitution if necessary.",
+        "No cheese is called for. For a vegan alternative omit the anchovies and adjust seasoning to taste; the original recipe is fish-based.",
+        "The published recipe gives 200 g pasta, 5 anchovies, one garlic, 4 tsp salted capers, one small chili, 25 g parsley, 70 g Gaeta olives and a 400 g tin of cherry tomatoes. It specifies an unmeasured olive-oil drizzle, a roughly 2-minute aromatic sauté, a 10–12-minute tomato simmer, and a reserved cup of pasta water.",
+        "The measured oil, approximate caper weight, pasta-pot water and salt, and package-relative early transfer and measured pasta-water additions are cookbook first-trial adaptations, not published quantities or verified results. Record actual amounts when cooked.",
+        "Video analysis (Cooking Video PKCE/Gemini v0.3.1, unverified observations): garlic and chili prep 00:10–00:14, olive pitting near 00:18, aromatics in oil 00:25–00:36, canned tomatoes 00:39, pasta 00:49, transfer 00:55, parsley and tossing 00:58–01:03. The official written recipe takes precedence for quantities, simmer time and adding parsley off the heat; video estimates are not used as exact measurements."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "Francesco Mattana (Our Cooking Journey), Spaghetti Alla Puttanesca, original video: https://www.youtube.com/watch?v=BbbRi9UVZiQ . Cooking Video PKCE v0.3.1 retrieved YouTube metadata and returned Gemini visual/audio observations; these are model-derived, not independently replayed. Author's official English recipe https://www.ourcookingjourney.com/recipe-pages/spaghetti-puttanesca verified directly on 2026-12-23 and used as the authority for ingredient quantities and written method. Adaptations follow the cookbook's pasta-pan-finish rule and are labeled. Not yet reported as cooked."
     }
   ]
 }
