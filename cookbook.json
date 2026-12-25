@@ -3911,6 +3911,82 @@
       ],
       "status": "complete_generated_in_conversation",
       "source_note": "Video: https://www.youtube.com/watch?v=TlBMpwc56Ac . Cooking Video PKCE Gemini analysis on 2026-12-23 provided timestamped visual observations. User-supplied independent Gemini summary pasta_con_broccoli_arriminati_agentic_recipe.md identifies Chef Passaretti, Palermo/Sicily context and quantities reportedly from the video description; these details were independently verified in the expanded original YouTube description using the browser on 2026-12-23, after the initial web retrieval failed. Updated at user request, preserving timestamp evidence and marking cookbook adaptations. Not yet reported as cooked."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "צמחוני",
+      "main_ingredients": [
+        "ספגטי",
+        "עגבניות שרי",
+        "עגבניות תמר קטנות",
+        "שום",
+        "בזיליקום",
+        "גרנה פדנו",
+        "שמן זית"
+      ],
+      "techniques": [
+        "טיגון עדין",
+        "ריכוך עגבניות במחבת",
+        "מעיכה",
+        "בישול פסטה אל דנטה",
+        "סיום בישול עם הרוטב",
+        "אמולסיית גבינה"
+      ],
+      "technique_ids": [
+        "gentle_frying",
+        "tomato_softening",
+        "mashing",
+        "pasta_al_dente",
+        "pan_finish",
+        "cheese_emulsion"
+      ],
+      "title": "Spaghetti al Pomodoro – Francesco Mattana",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "milk"
+      ],
+      "equipment": [
+        "מחבת רחבה עם מכסה",
+        "סיר פסטה רחב",
+        "קערית",
+        "פומפייה",
+        "משקל מטבח",
+        "מלקחיים"
+      ],
+      "description": "Fresh cherry and baby plum tomato spaghetti with gently cooked whole garlic, basil, extra virgin olive oil and Grana Padano. Serves 4 adults. Finish the pasta and cheese emulsion in the wide pasta pot rather than overcrowding the skillet.",
+      "ingredients": [
+        "400 g dry bronze-drawn spaghetti",
+        "600 g ripe cherry and baby plum tomatoes, halved",
+        "6 garlic cloves, peeled and lightly crushed",
+        "60 mL extra virgin olive oil (40 mL for cooking, 20 mL for finishing)",
+        "20 fresh basil leaves, divided (12 for cooking, 8 for finishing)",
+        "50 g finely grated Grana Padano",
+        "60 mL water for the tomato sauce",
+        "4 L water and 32 g salt for cooking the pasta",
+        "Reserve 300 mL starchy pasta water; use 120 mL initially to finish the pasta and 40–50 mL for the cheese paste, adding more as needed.",
+        "Salt to taste for the tomato sauce"
+      ],
+      "steps": [
+        "Halve the tomatoes, lightly crush the whole garlic cloves, finely grate and weigh the cheese, and measure all other ingredients before cooking. Read the package cooking time and bring the salted pasta water to a boil.",
+        "Heat 40 mL olive oil in the skillet over medium-low heat. Gently fry the whole garlic cloves for about 1 minute without letting them brown strongly.",
+        "Add the tomatoes, 12 torn basil leaves, a little salt and 60 mL fresh water. Cover and cook for 10–15 minutes as a first-trial timing for four portions, until the tomatoes release their juices and the garlic is soft.",
+        "Remove the softened garlic, mash with the flat side of a knife into a paste, and stir it back into the tomato sauce.",
+        "Time the spaghetti so the sauce is ready before the pasta. About 2 minutes before the package cooking time, taste to confirm the spaghetti is just shy of al dente. Reserve 300 mL of the pasta water and drain the spaghetti.",
+        "Transfer the tomato sauce to the now-empty wide pasta pot, add the spaghetti and 120 mL reserved pasta water. Toss over medium heat until al dente and the sauce coats the pasta, adding more water gradually if necessary.",
+        "While the pasta finishes, mix the pre-grated cheese in a bowl with 40–50 mL reserved pasta water that has cooled to warm (not boiling) to make a smooth paste.",
+        "Turn off the heat and wait for bubbling to stop. Incorporate the cheese paste, remaining 20 mL olive oil and 8 torn basil leaves while tossing continuously. Adjust with remaining pasta water as needed to achieve a glossy emulsion; do not boil after adding cheese. Serve immediately."
+      ],
+      "tips": [
+        "The distinctive technique is to gently cook whole garlic cloves with the tomatoes, remove them once soft, mash them and return the paste to the sauce.",
+        "For four portions, cook the sauce in the skillet and finish the pasta in the roomy pasta pot. This is the same early-transfer sauce-finishing technique as pan_finish, adapted to the available vessel.",
+        "The fresh tomato and pasta quantities are scaled from the two-portion version discussed in the conversation. Measured oil, basil, cheese and water, salt, the longer covered cooking time, cheese paste and wide-pot finishing are practical first-trial adaptations, not verified exact quantities or timings from the video.",
+        "Grana Padano normally uses animal rennet; for strict vegetarian requirements, substitute a hard cheese made with non-animal rennet. The cookbook's dairy classification is used here.",
+        "Record actual quantities, texture and timing after the first cook; this recipe has not yet been reported as cooked."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "Francesco Mattana / Our Cooking Journey, Spaghetti Al Pomodoro - Spaghetti With Tomato. Video: https://www.youtube.com/watch?v=ugdCt7yFtiY . Official recipe: https://www.ourcookingjourney.com/recipe-pages/spaghetti-al-pomodoro . Cooking Video PKCE (Gemini, analysis v0.3.1) reported garlic and oil 00:10–00:19, tomatoes and basil 00:20–00:34, water and covered cooking 00:36–00:41, garlic mashed and returned 00:42–00:47, spaghetti transferred 00:54–00:58, pasta water, oil, basil and Grana Padano 01:02–01:13, plating 01:14–01:21. Video observations are model-reported and may be inaccurate; the YouTube description provides no exact amounts. The preceding conversation reconciled the tomato amount and garlic sequence against the linked official recipe; the page was not independently rechecked during this save. Four-adult-serving adaptation explicitly approved on 2026-12-25. Existing personal cherry tomato/chili spaghetti trial is a separate recipe."
     }
   ]
 }
