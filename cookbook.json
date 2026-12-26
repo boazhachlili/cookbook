@@ -3987,6 +3987,80 @@
       ],
       "status": "complete_generated_in_conversation",
       "source_note": "Francesco Mattana / Our Cooking Journey, Spaghetti Al Pomodoro - Spaghetti With Tomato. Video: https://www.youtube.com/watch?v=ugdCt7yFtiY . Official recipe: https://www.ourcookingjourney.com/recipe-pages/spaghetti-al-pomodoro . Cooking Video PKCE (Gemini, analysis v0.3.1) reported garlic and oil 00:10–00:19, tomatoes and basil 00:20–00:34, water and covered cooking 00:36–00:41, garlic mashed and returned 00:42–00:47, spaghetti transferred 00:54–00:58, pasta water, oil, basil and Grana Padano 01:02–01:13, plating 01:14–01:21. Video observations are model-reported and may be inaccurate; the YouTube description provides no exact amounts. The preceding conversation reconciled the tomato amount and garlic sequence against the linked official recipe; the page was not independently rechecked during this save. Four-adult-serving adaptation explicitly approved on 2026-12-25. Existing personal cherry tomato/chili spaghetti trial is a separate recipe."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי",
+      "diet": "דגי",
+      "main_ingredients": [
+        "ספגטי",
+        "שרימפס",
+        "פטריות שמפיניון",
+        "חמאה",
+        "שום",
+        "פטרוזיליה"
+      ],
+      "techniques": [
+        "צריבה",
+        "טיגון קל",
+        "טיגון עדין",
+        "בישול פסטה אל דנטה",
+        "סיום בישול במחבת",
+        "אמולסיית חמאה ומי פסטה"
+      ],
+      "technique_ids": [
+        "searing",
+        "sauteing",
+        "gentle_frying",
+        "pasta_al_dente",
+        "pan_finish"
+      ],
+      "title": "Garlic Butter Shrimp Pasta with Mushrooms – Gina’s Table",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "milk",
+        "crustaceans"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "קערה",
+        "מלקחיים",
+        "משקל מטבח",
+        "מצקת"
+      ],
+      "description": "Italian-inspired spaghetti with seared shrimp, sautéed mushrooms, garlic and a silky butter-and-pasta-water emulsion, without cream or cheese. Serves 2; approximately 25 minutes (estimated).",
+      "ingredients": [
+        "200 g dry spaghetti",
+        "300 g peeled and deveined shrimp",
+        "180 g button mushrooms, thickly sliced or quartered",
+        "30 g butter",
+        "4 garlic cloves, finely minced",
+        "15 mL olive oil, divided between shrimp and mushrooms (suggested measured amount)",
+        "10 g fresh parsley, finely chopped (suggested measured amount)",
+        "Shrimp seasoning: 1/8 tsp fine salt, 1/4 tsp ground black pepper, 1/4 tsp paprika",
+        "1 tsp salt for the pasta water (reported onscreen); adjust to water volume and taste",
+        "1/4 tsp ground black pepper for the sauce (reported onscreen)",
+        "Reserve 300 mL starchy pasta water; use 200 mL initially, then add more as needed"
+      ],
+      "steps": [
+        "Prepare and weigh all ingredients, chop the parsley and garlic, and cut the mushrooms. Read the pasta package cooking time. Season the shrimp evenly with salt, black pepper and paprika (00:07–00:13).",
+        "Bring salted water to a boil and start cooking the spaghetti; time the sauce so it is ready before the pasta reaches al dente (00:14–00:23).",
+        "Heat half the olive oil in a wide skillet over medium-high to high heat. Sear the shrimp in a single layer, turning once, until just cooked through and opaque; remove immediately to a clean plate (00:24–00:45).",
+        "Add the remaining oil to the same skillet. Sauté mushrooms until browned and tender; transfer to the plate with the cooked shrimp (00:46–01:22).",
+        "Lower the heat, melt the butter and gently cook the minced garlic for 30–60 seconds until fragrant, without browning it. Reserve 300 mL cooking water. Add 200 mL of the starchy water to the skillet and stir vigorously to combine the butter and liquid; season with the sauce pepper (01:23–01:46).",
+        "Taste the spaghetti about 2 minutes before the package cooking time. Transfer it to the skillet while just shy of al dente, toss over medium-low heat until glossy and finish cooking it in the sauce; add additional reserved water in small measured increments as needed (01:47–02:20; early transfer is a cookbook adaptation).",
+        "Return the cooked shrimp and mushrooms with their juices near the end and toss briefly to warm through without overcooking. Turn off the heat, add the parsley, toss and serve immediately (02:21–03:03)."
+      ],
+      "tips": [
+        "Use the pasta starch, butter and vigorous mixing to make the sauce glossy; do not add cream or cheese. Keep the garlic from browning.",
+        "The creator's published description specifies the pasta, shrimp, mushroom, butter and shrimp-seasoning amounts. The 200 mL initial pasta water, sauce pepper and pasta-water salt are reported onscreen by the video analysis; olive oil, parsley, 300 mL total reserved water, timing and early transfer are first-trial cookbook adaptations.",
+        "Cook shrimp only until just cooked, then remove them before making the sauce; add them back near the end.",
+        "The existing pasta pan-finish guideline applies; the grated-cheese emulsion guideline does not. The cookbook's דגי category is used for seafood; the crustacean allergen is explicitly identified."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "Source: Gina’s Table, ‘Garlic Butter Shrimp Pasta! So Simple, So Good!’ https://www.youtube.com/watch?v=dCk4MT4cyUA . Cooking Video PKCE analysis 0.3.1 retrieved YouTube Data API description metadata and reported timestamped visual/on-screen evidence on 2026-12-26. Observations are model-generated and not independently checked against the footage; published quantities and practical adaptations are separately identified. Approved by the user; not yet reported as cooked."
     }
   ]
 }
