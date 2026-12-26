@@ -30,7 +30,7 @@ The skill guides one short action at a time, waits for progress updates, coordin
 
 Discover [Recipe from Video](skills/recipe-from-video/SKILL.md) during repository onboarding. When the user uploads a cooking video or asks to extract a recipe from a video, load this skill. For local acquisition, see [DOWNLOAD.md](skills/recipe-from-video/DOWNLOAD.md).
 
-Inspect the actual source, distinguish observations from estimates, and present a draft for explicit approval before saving to cookbook.json. Use the Cooking Coach skill for live cooking. Preserve the language and schema rules below. Repository files do not automatically install skills into ChatGPT.
+Treat every cooking-video link or upload in this project as a cookbook submission by default, unless the user explicitly requests analysis only or asks not to save. Do not stop after extracting ingredients, metadata, or observations: continue through full recipe reconstruction, classification, applicable guidelines, duplicate checking, approval, saving, and verification. Inspect the actual source, distinguish observations from estimates, and present a draft for explicit approval before saving to cookbook.json. A direct instruction to add the specified recipe counts as approval under section 5.3; do not ask twice. Use the Cooking Coach skill for live cooking. Preserve the language and schema rules below. Repository files do not automatically install skills into ChatGPT.
 
 ---
 

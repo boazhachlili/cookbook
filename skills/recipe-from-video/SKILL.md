@@ -7,6 +7,8 @@ description: Extract and reconstruct recipes from uploaded cooking videos, for t
 
 ## Workflow
 
+A cooking-video link or upload is a cookbook submission by default unless the user explicitly opts out. Ingredient extraction alone does not complete the task; continue through recipe reconstruction, classification, duplicate checking, approval, persistence, and verification. An explicit request to add the specified recipe counts as approval; otherwise present the draft and request approval before saving.
+
 1. Obtain the video. Prefer an uploaded local video; if only a link is provided and video access is unavailable, ask for a permitted local copy. See `DOWNLOAD.md` for the optional local download workflow.
 2. Inspect the actual source: sample frames across the full duration, increase sampling around ingredient additions and technique changes, and use available audio, captions or transcripts. If video processing is unavailable, ask for screenshots or a transcript. Never claim to have inspected inaccessible material.
 3. Record ingredients, quantities, sequence, heat, timings, texture cues, tools and plating. Use timestamps for significant observations. Distinguish observed, spoken, inferred and unknown details; do not invent exact quantities or timings.
