@@ -4061,6 +4061,98 @@
       ],
       "status": "complete_generated_in_conversation",
       "source_note": "Source: Gina’s Table, ‘Garlic Butter Shrimp Pasta! So Simple, So Good!’ https://www.youtube.com/watch?v=dCk4MT4cyUA . Cooking Video PKCE analysis 0.3.1 retrieved YouTube Data API description metadata and reported timestamped visual/on-screen evidence on 2026-12-26. Observations are model-generated and not independently checked against the footage; published quantities and practical adaptations are separately identified. Approved by the user; not yet reported as cooked."
+    },
+    {
+      "section": "פסטות",
+      "cuisine": "איטלקי-אמריקאי",
+      "diet": "בשרי",
+      "main_ingredients": [
+        "לינגוויני",
+        "שרימפס",
+        "שמנת",
+        "מוצרלה",
+        "פרמזן",
+        "פטריות חומות",
+        "עגבניות שרי",
+        "ציר עוף"
+      ],
+      "techniques": [
+        "צריבה",
+        "טיגון קל",
+        "בישול עדין",
+        "ריכוך עגבניות במחבת",
+        "בישול פסטה אל דנטה",
+        "סיום בישול במחבת",
+        "אמולסיית גבינה"
+      ],
+      "technique_ids": [
+        "searing",
+        "sauteing",
+        "simmering",
+        "tomato_softening",
+        "pasta_al_dente",
+        "pan_finish",
+        "cheese_emulsion"
+      ],
+      "title": "Creamy Shrimp Pasta – The Cook Wife",
+      "language": "en",
+      "contains": [
+        "wheat",
+        "milk",
+        "crustaceans"
+      ],
+      "equipment": [
+        "סיר לפסטה",
+        "מחבת רחבה",
+        "מלקחיים",
+        "משקל מטבח",
+        "פומפייה",
+        "מצקת"
+      ],
+      "description": "Linguine with paprika-seasoned seared shrimp, mushrooms and cherry tomatoes in a creamy chicken-stock sauce with mozzarella and Parmesan. Serves 2; approximately 25–30 minutes (first-trial estimate).",
+      "ingredients": [
+        "180 g dry linguine",
+        "225 g raw peeled and deveined shrimp",
+        "2 g sweet paprika for shrimp",
+        "1 g garlic powder",
+        "1 g onion powder",
+        "1 g fine salt and 0.5 g ground black pepper for shrimp",
+        "15 mL olive oil",
+        "20 g unsalted butter",
+        "60 g finely diced yellow onion",
+        "10 g minced fresh garlic",
+        "3 g sweet paprika for sauce",
+        "1 g mixed dried herbs",
+        "0.5 g red pepper flakes",
+        "80 mL chicken stock",
+        "100 g brown mushrooms, sliced",
+        "100 g cherry tomatoes, halved",
+        "180 mL heavy whipping cream",
+        "15 g finely grated Parmesan",
+        "15 g grated low-moisture mozzarella",
+        "2 L water and 15 g salt for pasta (adjust to stock salinity)",
+        "Reserve 250 mL pasta cooking water; start with 50 mL in the pan, add in 15–30 mL increments if needed",
+        "5 g chopped fresh parsley (optional garnish, reported in the footage but not listed in description)"
+      ],
+      "steps": [
+        "Weigh and prepare all ingredients; grate both cheeses before cooking and keep separate. Pat the shrimp dry and coat evenly with the shrimp seasoning. Read the package cooking time.",
+        "Bring the salted water to a boil. Start the pasta when the sauce preparation is sufficiently advanced that it will be ready before the pasta reaches al dente (source shows pasta entering water at 00:09).",
+        "Heat olive oil in a wide skillet over medium-high heat. Sear shrimp in a single layer, turning once, approximately 1–2 minutes per side depending on size, until just opaque and cooked through. Remove to a clean plate (00:12–00:22).",
+        "Reduce heat to medium and melt the butter in the same skillet. Soften onion for 2–3 minutes, add garlic for 30 seconds, then stir in sauce paprika, dried herbs and chili flakes for 15–20 seconds, avoiding scorching (00:23–00:32).",
+        "Deglaze with chicken stock, stirring up the browned bits. Add sliced mushrooms and halved cherry tomatoes. Simmer until the mushrooms are tender and the tomatoes soften, approximately 3–5 minutes (00:35–00:39).",
+        "Add cream and simmer gently for 1–2 minutes. Reserve 250 mL pasta water before transfer. Taste the pasta 2 minutes before package time; when slightly firm, transfer it to the skillet with 50 mL pasta water. Toss at medium-low heat for 1–2 minutes, testing doneness and adding water in measured 15–30 mL increments as needed (cream at 00:43, pasta at 00:48).",
+        "Take the skillet off the heat once pasta is al dente. Stir in Parmesan gradually; then add mozzarella in small pinches, tossing until incorporated. Loosen with a little warm pasta water if needed. Do not boil the cheese sauce. The video adds the cheeses before the pasta (00:46); this controlled-heat sequencing is a cookbook adaptation.",
+        "Fold in cooked shrimp and their juices, warming briefly in residual heat (00:54). Finish with optional chopped parsley and serve immediately."
+      ],
+      "tips": [
+        "All ingredient quantities, servings and real cooking times are suggested first-trial adaptations; none were published numerically by the creator.",
+        "The original lists chicken stock, so this entry uses the meat category despite shrimp being the principal protein. A seafood-stock or vegetable-stock variation would omit poultry stock; not part of the original.",
+        "The source reports mozzarella and Parmesan melted into cream before pasta transfer. The cookbook version finishes pasta first and incorporates pre-grated cheese off heat to minimize clumping; a separate cheese paste is not necessary for this cream sauce.",
+        "The video analysis reports parsley garnish at 00:01–00:03, but the creator does not list it. Keep yellow onion as explicitly published despite uncertain visual identification.",
+        "Applicable guidelines: pasta pan-finish and grated-cheese emulsion. After testing, record actual liquid usage, cheese ratios and final timing."
+      ],
+      "status": "complete_generated_in_conversation",
+      "source_note": "The Cook Wife, ‘Creamy Shrimp Pasta’, https://www.youtube.com/watch?v=YMVy_ixWYIs . Description independently verified on YouTube; Cooking Video PKCE analysis 0.3.1 retrieved matching metadata and reported timestamped visual observations on 2026-12-26. Footage observations are model-generated and not independently verified. No source measurements or serving count; all proposed amounts/timings are first-trial adaptations. User explicitly requested cookbook inclusion; not yet reported as cooked."
     }
   ]
 }
