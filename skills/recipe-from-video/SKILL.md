@@ -7,7 +7,7 @@ description: Prepare recipes for boazhachlili/cookbook from cooking video upload
 
 ## Cookbook default
 
-A bare cooking video link starts a cookbook draft. Respect narrower requests and confirm the video is about cooking before proceeding. Use [boazhachlili/cookbook](https://github.com/boazhachlili/cookbook) on `main` unless the user specifies another destination. Read the current README.md and cookbook.json there before drafting. If access fails, disclose which checks remain pending.
+A cooking-video link or upload is a cookbook submission by default unless the user explicitly opts out. Ingredient extraction alone does not complete the task; continue through recipe reconstruction, classification, duplicate checking, approval, persistence, and verification. An explicit request to add the specified recipe counts as approval; otherwise present the draft and request approval before saving. Respect narrower requests and confirm the video is about cooking before proceeding. Use [boazhachlili/cookbook](https://github.com/boazhachlili/cookbook) on `main` unless the user specifies another destination. Read the current README.md and cookbook.json there before drafting. If access fails, disclose which checks remain pending.
 
 ## Workflow
 
